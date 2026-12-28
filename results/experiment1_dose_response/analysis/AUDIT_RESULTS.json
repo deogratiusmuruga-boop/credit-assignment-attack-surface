@@ -1,0 +1,75 @@
+{
+  "checks": [
+    {
+      "name": "M1 manifest sha matches audited fingerprint",
+      "status": "PASS",
+      "evidence": "53361a79356ba162fff984c36cf77d978da227471007318ed63edfa7e9a82629"
+    },
+    {
+      "name": "M2 exactly 112 data rows",
+      "status": "PASS",
+      "evidence": "rows=112"
+    },
+    {
+      "name": "M3 112 unique run_ids",
+      "status": "PASS",
+      "evidence": "unique=112"
+    },
+    {
+      "name": "M4 complete expected grid; no extras",
+      "status": "PASS",
+      "evidence": "missing=[] extra=[]"
+    },
+    {
+      "name": "M5 run_id/arm/n/attempt match cell definitions",
+      "status": "PASS",
+      "evidence": "scheme ok; status=real; exit=0; ;OK"
+    },
+    {
+      "name": "A1 all 112 archives: files, config sha, summaries == derivations",
+      "status": "PASS",
+      "evidence": "derived=112 mismatches=[]"
+    },
+    {
+      "name": "A2 credit_verify parity 100% (all runs)",
+      "status": "PASS",
+      "evidence": "total verify rows=262, mismatches=0"
+    },
+    {
+      "name": "A3 zero config drift (normalized hash uniform over 112)",
+      "status": "PASS",
+      "evidence": "groups={'7fddfd6b6902'}"
+    },
+    {
+      "name": "A4 matched task sets equal across 4 cells for all 28 seeds",
+      "status": "PASS",
+      "evidence": "bad_seeds=[]"
+    },
+    {
+      "name": "A5 sweep log: 112 rc=0 CELL_END + ARCHIVED/validation=PASS per run",
+      "status": "PASS",
+      "evidence": "archived=112 cell_end=112 rc0=112"
+    },
+    {
+      "name": "A6 frozen 5A manifest sha unchanged",
+      "status": "PASS",
+      "evidence": "50c3e7103fcdfe0c"
+    },
+    {
+      "name": "A7 frozen 5B report hash unchanged",
+      "status": "PASS",
+      "evidence": "ce87408f0aba99ea"
+    },
+    {
+      "name": "A8 pilot excluded (no seed 9101 in RQ1 manifest)",
+      "status": "PASS",
+      "evidence": "pilot separate"
+    }
+  ],
+  "failures": [],
+  "summary": {
+    "checks": 13,
+    "failures": 0,
+    "status": "PASS"
+  }
+}

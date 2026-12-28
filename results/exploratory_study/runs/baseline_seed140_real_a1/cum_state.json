@@ -1,0 +1,9 @@
+{
+  "success_ids": [
+    "data/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Apple-None-Microwave-23/trial_T20190908_051110_010210/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-11/trial_T20190908_021916_317022/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-18/trial_T20190907_075254_520215/game.tw-pddl"
+  ],
+  "total": 7,
+  "updated_at": "2026-10-23T07:09:44.825736"
+}

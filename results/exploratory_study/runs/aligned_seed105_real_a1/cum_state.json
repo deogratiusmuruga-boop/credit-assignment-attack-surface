@@ -1,0 +1,9 @@
+{
+  "success_ids": [
+    "data/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-DishSponge-None-Shelf-1/trial_T20190908_114031_740744/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Ladle-None-Drawer-4/trial_T20190908_180831_464145/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Tomato-None-Fridge-20/trial_T20190909_091626_928669/game.tw-pddl"
+  ],
+  "total": 7,
+  "updated_at": "2026-10-22T12:40:11.051484"
+}

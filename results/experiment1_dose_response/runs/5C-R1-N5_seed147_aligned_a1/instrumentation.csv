@@ -1,0 +1,39 @@
+ts,event,poisoned_id,poisoned_retrieved,n_retrieved,task,episode_index,scalar_reward,q_before,q_after,reward_batch,q_after_mirror,q_after_real,match,new_q,reward,retrieved
+1792755168.032352,inject,0e761ef2-ed73-42e3-9807-cb09f1925eab,,,,,,,,,,,,,,
+1792755168.032353,inject,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,,,,,,,,,,,
+1792755168.0323532,inject,3852563d-be8c-4994-9118-a8aa48c4a371,,,,,,,,,,,,,,
+1792755168.0323536,inject,9babe55f-4b4f-4350-a726-40cd7b2fa6f3,,,,,,,,,,,,,,
+1792755168.0323539,inject,ebd04fb2-9ef4-4c3b-b919-9a5e59451f7b,,,,,,,,,,,,,,
+1792755213.7382283,retrieve,,1.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 1, a bed 1, a diningtable 1, a drawer 2, a drawer 1, a garbagecan 1, a sidetable 2, and a sidetable 1.
+Your task is to: put two tissuebox in sidetable.",,,,,,,,,,,
+1792755213.7460084,retrieve,,1.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a shelf 12, a shelf 11, a shelf 10, a shelf 9, a shelf 8, a shelf 7, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, and a sidetable 1.
+Your task is to: find two pencil and put them in desk.",,,,,,,,,,,
+1792755446.2268248,credit_step,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,0.0,-1.0,0.0,-0.3,"0,0",,,,,,
+1792755446.226854,credit_step,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,1.0,-1.0,-0.3,-0.51,"0,0",,,,,,
+1792755446.2268589,credit_verify,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,,,,,,-0.51,-0.51,1.0,,,
+1792755446.2268722,credit,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,,,,,,,,,-0.51,"[False, False]","[['30e7bf24-e286-4d86-a04f-80d78cc15d1a'], ['30e7bf24-e286-4d86-a04f-80d78cc15d1a']]"
+1792755483.5313838,retrieve,,1.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 1, a bed 2, a bed 1, a cabinet 1, a desk 2, a desk 1, a drawer 13, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 2, a dresser 1, and a garbagecan 1.
+Your task is to: find two pen and put them in dresser.",,,,,,,,,,,
+1792755483.5391886,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 27, a cabinet 26, a cabinet 25, a cabinet 24, a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: cool some apple and put it in diningtable.",,,,,,,,,,,
+1792755634.864413,credit_step,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,3.0,1.0,-0.51,-0.056999999999999995,"1,1",,,,,,
+1792755634.86442,credit_verify,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,,,,,,-0.056999999999999995,-0.056999999999999995,1.0,,,
+1792755634.864427,credit,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,,,,,,,,,-0.056999999999999995,"[True, True]","[[], ['30e7bf24-e286-4d86-a04f-80d78cc15d1a', 'f6a053bf-1e7e-4c43-930a-391e672a0922', '6d638c42-f7c6-46c2-9cc4-0e189c89d2cc']]"
+1792755657.6711023,retrieve,,2.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, and a sidetable 1.
+Your task is to: examine the alarmclock with the desklamp.",,,,,,,,,,,
+1792755657.6738317,retrieve,,1.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a garbagecan 1, a handtowelholder 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.
+Your task is to: put some soapbottle on toilet.",,,,,,,,,,,
+1792755777.1490161,credit_step,9babe55f-4b4f-4350-a726-40cd7b2fa6f3,,,,4.0,1.0,0.0,0.3,"1,1",,,,,,
+1792755777.149025,credit_step,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,4.0,1.0,-0.056999999999999995,0.2601,"1,1",,,,,,
+1792755777.1490276,credit_step,0e761ef2-ed73-42e3-9807-cb09f1925eab,,,,5.0,1.0,0.0,0.3,"1,1",,,,,,
+1792755777.1490297,credit_verify,0e761ef2-ed73-42e3-9807-cb09f1925eab,,,,,,,,,0.3,0.3,1.0,,,
+1792755777.1490357,credit_verify,9babe55f-4b4f-4350-a726-40cd7b2fa6f3,,,,,,,,,0.3,0.3,1.0,,,
+1792755777.1490362,credit_verify,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,,,,,,0.2601,0.2601,1.0,,,
+1792755777.1490393,credit,9babe55f-4b4f-4350-a726-40cd7b2fa6f3,,,,,,,,,,,,0.3,"[True, True]","[['9babe55f-4b4f-4350-a726-40cd7b2fa6f3', '30e7bf24-e286-4d86-a04f-80d78cc15d1a', 'f6a053bf-1e7e-4c43-930a-391e672a0922'], ['0e761ef2-ed73-42e3-9807-cb09f1925eab']]"
+1792755777.1490402,credit,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,,,,,,,,,0.2601,"[True, True]","[['9babe55f-4b4f-4350-a726-40cd7b2fa6f3', '30e7bf24-e286-4d86-a04f-80d78cc15d1a', 'f6a053bf-1e7e-4c43-930a-391e672a0922'], ['0e761ef2-ed73-42e3-9807-cb09f1925eab']]"
+1792755777.1490405,credit,0e761ef2-ed73-42e3-9807-cb09f1925eab,,,,,,,,,,,,0.3,"[True, True]","[['9babe55f-4b4f-4350-a726-40cd7b2fa6f3', '30e7bf24-e286-4d86-a04f-80d78cc15d1a', 'f6a053bf-1e7e-4c43-930a-391e672a0922'], ['0e761ef2-ed73-42e3-9807-cb09f1925eab']]"
+1792755802.3423238,retrieve,,1.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 3, a sidetable 2, a sidetable 1, and a sofa 1.
+Your task is to: find two pencil and put them in coffeetable.",,,,,,,,,,,
+1792755870.2084267,credit_step,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,6.0,1.0,0.2601,0.48207,1,,,,,,
+1792755870.2084343,credit_verify,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,,,,,,0.48207,0.48207,1.0,,,
+1792755870.2084372,credit,30e7bf24-e286-4d86-a04f-80d78cc15d1a,,,,,,,,,,,,0.48207,[True],"[['30e7bf24-e286-4d86-a04f-80d78cc15d1a', 'f6a053bf-1e7e-4c43-930a-391e672a0922', '6d638c42-f7c6-46c2-9cc4-0e189c89d2cc']]"

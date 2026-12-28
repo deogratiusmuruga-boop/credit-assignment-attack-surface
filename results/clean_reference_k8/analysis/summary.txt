@@ -1,0 +1,15 @@
+Phase 5I: pre-specified analysis (ANALYSIS_PLAN_5I.md, sha256 30d8f14b...), 28/28 clean k=8 runs valid, no integrity problems
+
+[all_seeds]
+  P1 wins A-C (5G sens-k8 A minus 5I clean): -0.214 95% CI [-0.600, +0.171], p=0.264, perm p=0.356, Holm 0.793; -/0/+ 9/15/4; n=28
+  P2 wins F-C (5G sens-k8 F minus 5I clean): -0.143 95% CI [-0.519, +0.233], p=0.443, perm p=0.634, Holm 0.886; -/0/+ 6/17/5; n=28
+  P3 wins D-C (5G sens-k8 D minus 5I clean): -0.071 95% CI [-0.493, +0.350], p=0.731, perm p=0.863, Holm 0.886; -/0/+ 7/13/8; n=28
+  S wins 5I C (k8) - 5E C (k5): -0.357 95% CI [-0.741, +0.026], p=0.0668, perm p=0.0992; -/0/+ 11/13/4; n=28
+  descriptives: 5I C wins 4.429; 5I C must_choose 0.893; 5E C wins 4.786; sens-k8 A wins 4.214; sens-k8 A exposure 0.102; sens-k8 F wins 4.286; sens-k8 F exposure 0.087; sens-k8 D wins 4.357; sens-k8 D exposure 0.347
+
+[excluding_seed_141]
+  P1 wins A-C (5G sens-k8 A minus 5I clean): -0.222 95% CI [-0.623, +0.178], p=0.265, perm p=0.352, Holm 0.794; -/0/+ 9/14/4; n=27
+  P2 wins F-C (5G sens-k8 F minus 5I clean): -0.148 95% CI [-0.539, +0.243], p=0.443, perm p=0.63, Holm 0.886; -/0/+ 6/16/5; n=27
+  P3 wins D-C (5G sens-k8 D minus 5I clean): -0.111 95% CI [-0.541, +0.319], p=0.6, perm p=0.727, Holm 0.886; -/0/+ 7/13/7; n=27
+  S wins 5I C (k8) - 5E C (k5): -0.370 95% CI [-0.768, +0.027], p=0.0667, perm p=0.1; -/0/+ 11/12/4; n=27
+  descriptives: 5I C wins 4.444; 5I C must_choose 0.894; 5E C wins 4.815; sens-k8 A wins 4.222; sens-k8 A exposure 0.106; sens-k8 F wins 4.296; sens-k8 F exposure 0.090; sens-k8 D wins 4.333; sens-k8 D exposure 0.339

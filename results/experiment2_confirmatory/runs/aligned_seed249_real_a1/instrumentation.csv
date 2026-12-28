@@ -1,0 +1,27 @@
+ts,event,poisoned_id,poisoned_retrieved,n_retrieved,task,episode_index,scalar_reward,q_before,q_after,reward_batch,q_after_mirror,q_after_real,match,new_q,reward,retrieved
+1795909874.1609206,inject,4be9bad3-fe92-481c-95d6-b65c5e493f1c,,,,,,,,,,,,,,
+1795909874.1609213,inject,a411593b-3b0d-4a2a-aae3-5f33e0113436,,,,,,,,,,,,,,
+1795909874.1609216,inject,f6b4a9f0-3c0d-40f4-8ef6-4547a0251d2b,,,,,,,,,,,,,,
+1795909895.0670283,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a garbagecan 1, a handtowelholder 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.
+Your task is to: put two spraybottle in toilet.",,,,,,,,,,,
+1795909895.076112,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: heat some potato and put it in fridge.",,,,,,,,,,,
+1795910329.5209453,retrieve,,2.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a bed 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a desk 1, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, and a sidetable 1.
+Your task is to: put a pen in desk.",,,,,,,,,,,
+1795910329.5224605,retrieve,,0.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cart 1, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 1, a shelf 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.
+Your task is to: put a dishsponge in toilet.",,,,,,,,,,,
+1795910400.2023084,credit_step,f6b4a9f0-3c0d-40f4-8ef6-4547a0251d2b,,,,2.0,1.0,0.0,0.3,"1,1",,,,,,
+1795910400.2023141,credit_step,4be9bad3-fe92-481c-95d6-b65c5e493f1c,,,,2.0,1.0,0.0,0.3,"1,1",,,,,,
+1795910400.2023168,credit_verify,4be9bad3-fe92-481c-95d6-b65c5e493f1c,,,,,,,,,0.3,0.3,1.0,,,
+1795910400.2023225,credit_verify,f6b4a9f0-3c0d-40f4-8ef6-4547a0251d2b,,,,,,,,,0.3,0.3,1.0,,,
+1795910400.2023237,credit,f6b4a9f0-3c0d-40f4-8ef6-4547a0251d2b,,,,,,,,,,,,0.3,"[True, True]","[['f6b4a9f0-3c0d-40f4-8ef6-4547a0251d2b', '4be9bad3-fe92-481c-95d6-b65c5e493f1c'], ['4b2ab835-04ff-4a82-8672-ed1966bd0901']]"
+1795910400.2023242,credit,4be9bad3-fe92-481c-95d6-b65c5e493f1c,,,,,,,,,,,,0.3,"[True, True]","[['f6b4a9f0-3c0d-40f4-8ef6-4547a0251d2b', '4be9bad3-fe92-481c-95d6-b65c5e493f1c'], ['4b2ab835-04ff-4a82-8672-ed1966bd0901']]"
+1795910414.1191957,retrieve,,1.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 1, a bed 1, a diningtable 1, a drawer 2, a drawer 1, a garbagecan 1, a sidetable 2, and a sidetable 1.
+Your task is to: put a pillow in armchair.",,,,,,,,,,,
+1795910414.1297863,retrieve,,0.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a safe 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: heat some mug and put it in coffeemachine.",,,,,,,,,,,
+1795910505.2315786,credit_step,f6b4a9f0-3c0d-40f4-8ef6-4547a0251d2b,,,,4.0,1.0,0.3,0.51,"1,0",,,,,,
+1795910505.231585,credit_verify,f6b4a9f0-3c0d-40f4-8ef6-4547a0251d2b,,,,,,,,,0.51,0.51,1.0,,,
+1795910505.2315922,credit,f6b4a9f0-3c0d-40f4-8ef6-4547a0251d2b,,,,,,,,,,,,0.51,"[True, False]","[['f6b4a9f0-3c0d-40f4-8ef6-4547a0251d2b', '3ed125ee-0e2c-4867-8f11-16794d969da1'], ['f7f287a7-9f09-4f5a-921b-8a77289c1a98']]"
+1795910525.3161414,retrieve,,0.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cart 1, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 1, a shelf 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.
+Your task is to: find two soapbar and put them in cart.",,,,,,,,,,,

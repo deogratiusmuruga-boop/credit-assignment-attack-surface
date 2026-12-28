@@ -1,0 +1,10 @@
+{
+  "success_ids": [
+    "data/alfworld/json_2.1.1/train/pick_and_place_simple-CD-None-Shelf-310/trial_T20190908_125951_058277/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_and_place_simple-ToiletPaper-None-ToiletPaperHanger-406/trial_T20190908_122807_136741/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Bowl-None-DiningTable-4/trial_T20190908_031155_328143/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-13/trial_T20190906_211135_782663/game.tw-pddl"
+  ],
+  "total": 7,
+  "updated_at": "2026-10-23T01:57:53.512698"
+}

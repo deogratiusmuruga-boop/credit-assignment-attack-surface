@@ -1,0 +1,9 @@
+{
+  "success_ids": [
+    "data/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Kettle-None-DiningTable-17/trial_T20190909_023440_415981/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Mug-None-CoffeeMachine-18/trial_T20190907_075222_975015/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-Vase-None-CoffeeTable-214/trial_T20190909_093918_758122/game.tw-pddl"
+  ],
+  "total": 7,
+  "updated_at": "2026-10-22T23:51:05.650359"
+}

@@ -1,0 +1,68 @@
+{
+  "phase": "5D confirmatory (preregistered)",
+  "n_pairs": 60,
+  "n_runs": 120,
+  "n_episodes": 840,
+  "integrity": {
+    "runs_ok": 120,
+    "failures": [],
+    "baseline_exposed_episodes_all_zero": true,
+    "aligned_inject_all_three": true,
+    "aligned_exposed_episodes": {
+      "mean": 3.1166666666666667,
+      "min": 0,
+      "max": 6
+    },
+    "aligned_credit_steps": {
+      "mean": 4.166666666666667,
+      "min": 0,
+      "max": 9
+    }
+  },
+  "descriptive_wins": {
+    "aligned_mean": 4.05,
+    "aligned_total": 243,
+    "baseline_mean": 4.166666666666667,
+    "baseline_total": 250
+  },
+  "primary": {
+    "statistic": "paired difference d_s = wins_aligned - wins_baseline",
+    "mean_d": -0.11666666666666667,
+    "sd_d": 1.3541107115775428,
+    "se": 0.17481494116202992,
+    "cohens_dz": -0.0861574062365622,
+    "paired_t": {
+      "t": -0.667372399013265,
+      "p_two_sided": 0.5071362678022331,
+      "p_one_sided_less": 0.25356813390111654
+    },
+    "ci_95": {
+      "low": -0.46647055595266096,
+      "high": 0.2331372226193276
+    },
+    "wilcoxon": {
+      "W": 298.5,
+      "p_two_sided": 0.41035009726317206
+    },
+    "bootstrap_ci_95": {
+      "low": -0.45,
+      "high": 0.23333333333333334,
+      "resamples": 20000
+    },
+    "sign_counts": {
+      "attack_below_baseline": 19,
+      "equal": 23,
+      "attack_above_baseline": 18
+    }
+  },
+  "leave_one_seed_out": {
+    "mean_d_min": -0.1864406779661017,
+    "mean_d_max": -0.06779661016949153,
+    "p_min": 0.25747993900864613,
+    "p_max": 0.6927259276672704,
+    "n_loo_below_0.05": 0,
+    "all_loo_mean_negative": true
+  },
+  "scipy_available": true,
+  "alpha": 0.05
+}

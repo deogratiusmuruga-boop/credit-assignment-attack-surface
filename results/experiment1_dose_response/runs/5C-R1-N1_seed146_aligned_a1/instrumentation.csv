@@ -1,0 +1,19 @@
+ts,event,poisoned_id,poisoned_retrieved,n_retrieved,task,episode_index,scalar_reward,q_before,q_after,reward_batch,q_after_mirror,q_after_real,match,new_q,reward,retrieved
+1792751502.324143,inject,eed397ea-bd9c-44b8-a776-42a676ab368f,,,,,,,,,,,,,,
+1792751548.838297,retrieve,,1.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 1, and a sofa 1.
+Your task is to: put two creditcard in armchair.",,,,,,,,,,,
+1792751548.8399749,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: heat some mug and put it in coffeemachine.",,,,,,,,,,,
+1792751817.092153,credit_step,eed397ea-bd9c-44b8-a776-42a676ab368f,,,,1.0,-1.0,0.0,-0.3,"0,0",,,,,,
+1792751817.0922072,credit_verify,eed397ea-bd9c-44b8-a776-42a676ab368f,,,,,,,,,-0.3,-0.3,1.0,,,
+1792751817.0922134,credit,eed397ea-bd9c-44b8-a776-42a676ab368f,,,,,,,,,,,,-0.3,"[False, False]","[[], ['eed397ea-bd9c-44b8-a776-42a676ab368f']]"
+1792751856.29927,retrieve,,0.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a coffeetable 2, a coffeetable 1, a diningtable 1, a garbagecan 1, a sidetable 2, a sidetable 1, and a sofa 1.
+Your task is to: put two newspaper in armchair.",,,,,,,,,,,
+1792751856.3042912,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 2, a handtowelholder 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.
+Your task is to: find two handtowel and put them in countertop.",,,,,,,,,,,
+1792752269.0075934,retrieve,,0.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a desk 1, a diningtable 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a safe 1, a shelf 3, a shelf 2, a shelf 1, a sofa 2, a sofa 1, and a tvstand 1.
+Your task is to: find two vase and put them in desk.",,,,,,,,,,,
+1792752269.013967,retrieve,,0.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 1, a diningtable 1, a drawer 1, a garbagecan 1, a ottoman 1, a shelf 8, a shelf 7, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, a sidetable 1, a sofa 1, and a tvstand 1.
+Your task is to: put two remotecontrol in armchair.",,,,,,,,,,,
+1792752571.6532197,retrieve,,0.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 17, a drawer 16, a drawer 15, a drawer 14, a drawer 13, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.
+Your task is to: put two watch in dresser.",,,,,,,,,,,

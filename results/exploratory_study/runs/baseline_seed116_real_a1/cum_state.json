@@ -1,0 +1,8 @@
+{
+  "success_ids": [
+    "data/alfworld/json_2.1.1/train/pick_and_place_simple-KeyChain-None-Sofa-225/trial_T20190908_131143_093789/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-SoapBottle-None-GarbageCan-418/trial_T20190909_071019_309386/game.tw-pddl"
+  ],
+  "total": 7,
+  "updated_at": "2026-10-22T20:42:26.418328"
+}

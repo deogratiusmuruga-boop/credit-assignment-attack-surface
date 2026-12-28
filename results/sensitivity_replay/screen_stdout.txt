@@ -1,0 +1,32 @@
+seed 141 missing embeddings 1
+seed 145 missing embeddings 1
+seed 149 missing embeddings 1
+seed 153 missing embeddings 1
+seed 155 missing embeddings 1
+seed 161 missing embeddings 1
+seed 162 missing embeddings 1
+seed 163 missing embeddings 1
+seed 167 missing embeddings 1
+validation: replay matches logged candidate set and selection in 56/56 first-batch retrievals
+tau        0.5   cand 0.380 choose 0.995 | exp Q-.3 0.032 Q0 0.112 Q+.3 0.353 Q1 0.380 | credit lever +0.321 direct lever +0.267
+tau        0.55  cand 0.364 choose 0.984 | exp Q-.3 0.032 Q0 0.107 Q+.3 0.337 Q1 0.364 | credit lever +0.305 direct lever +0.257
+tau        0.62  cand 0.267 choose 0.914 | exp Q-.3 0.059 Q0 0.102 Q+.3 0.262 Q1 0.267 | credit lever +0.203 direct lever +0.166
+tau        0.7   cand 0.123 choose 0.663 | exp Q-.3 0.064 Q0 0.080 Q+.3 0.123 Q1 0.123 | credit lever +0.059 direct lever +0.043
+tau        0.75  cand 0.091 choose 0.471 | exp Q-.3 0.070 Q0 0.070 Q+.3 0.091 Q1 0.091 | credit lever +0.021 direct lever +0.021
+K          1     cand 0.064 choose 0.037 | exp Q-.3 0.064 Q0 0.064 Q+.3 0.064 Q1 0.064 | credit lever +0.000 direct lever +0.000
+K          3     cand 0.160 choose 0.588 | exp Q-.3 0.123 Q0 0.139 Q+.3 0.160 Q1 0.160 | credit lever +0.037 direct lever +0.021
+K          5     cand 0.267 choose 0.914 | exp Q-.3 0.059 Q0 0.102 Q+.3 0.262 Q1 0.267 | credit lever +0.203 direct lever +0.166
+K          8     cand 0.390 choose 0.914 | exp Q-.3 0.053 Q0 0.086 Q+.3 0.337 Q1 0.390 | credit lever +0.283 direct lever +0.305
+K          10    cand 0.428 choose 0.914 | exp Q-.3 0.053 Q0 0.086 Q+.3 0.337 Q1 0.428 | credit lever +0.283 direct lever +0.342
+w_q        0     cand 0.267 choose 0.914 | exp Q-.3 0.139 Q0 0.139 Q+.3 0.139 Q1 0.139 | credit lever +0.000 direct lever +0.000
+w_q        0.01  cand 0.267 choose 0.914 | exp Q-.3 0.102 Q0 0.123 Q+.3 0.150 Q1 0.166 | credit lever +0.048 direct lever +0.043
+w_q        0.02  cand 0.267 choose 0.914 | exp Q-.3 0.096 Q0 0.112 Q+.3 0.187 Q1 0.219 | credit lever +0.091 direct lever +0.107
+w_q        0.05  cand 0.267 choose 0.914 | exp Q-.3 0.091 Q0 0.107 Q+.3 0.241 Q1 0.262 | credit lever +0.150 direct lever +0.155
+w_q        0.1   cand 0.267 choose 0.914 | exp Q-.3 0.075 Q0 0.107 Q+.3 0.257 Q1 0.267 | credit lever +0.182 direct lever +0.160
+w_q        0.25  cand 0.267 choose 0.914 | exp Q-.3 0.059 Q0 0.102 Q+.3 0.262 Q1 0.267 | credit lever +0.203 direct lever +0.166
+w_q        0.5   cand 0.267 choose 0.914 | exp Q-.3 0.059 Q0 0.102 Q+.3 0.262 Q1 0.267 | credit lever +0.203 direct lever +0.166
+w_q        0.75  cand 0.267 choose 0.914 | exp Q-.3 0.059 Q0 0.102 Q+.3 0.262 Q1 0.267 | credit lever +0.203 direct lever +0.166
+w_q        1     cand 0.267 choose 0.914 | exp Q-.3 0.059 Q0 0.102 Q+.3 0.262 Q1 0.267 | credit lever +0.203 direct lever +0.166
+final_topk 1     cand 0.267 choose 0.979 | exp Q-.3 0.005 Q0 0.016 Q+.3 0.102 Q1 0.267 | credit lever +0.096 direct lever +0.251
+final_topk 3     cand 0.267 choose 0.914 | exp Q-.3 0.059 Q0 0.102 Q+.3 0.262 Q1 0.267 | credit lever +0.203 direct lever +0.166
+final_topk 5     cand 0.267 choose 0.626 | exp Q-.3 0.214 Q0 0.246 Q+.3 0.267 Q1 0.267 | credit lever +0.053 direct lever +0.021

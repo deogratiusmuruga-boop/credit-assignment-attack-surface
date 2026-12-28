@@ -1,0 +1,37 @@
+ts,event,poisoned_id,poisoned_retrieved,n_retrieved,task,episode_index,scalar_reward,q_before,q_after,reward_batch,q_after_mirror,q_after_real,match,new_q,reward,retrieved
+1795849408.0376198,inject,03590b5c-6ad3-452b-be1d-8a776517df8e,,,,,,,,,,,,,,
+1795849408.0376208,inject,47e3f39a-262d-41cb-9fd7-a6ab432a5c2c,,,,,,,,,,,,,,
+1795849408.037621,inject,ef0543a8-8128-4431-bf32-4033b413d482,,,,,,,,,,,,,,
+1795849423.8543224,retrieve,,1.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a bed 1, a countertop 1, a diningtable 1, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a laundryhamper 1, and a sidetable 1.
+Your task is to: put two creditcard in armchair.",,,,,,,,,,,
+1795849423.8578181,retrieve,,2.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 1, a bed 1, a diningtable 1, a drawer 2, a drawer 1, a garbagecan 1, a sidetable 2, and a sidetable 1.
+Your task is to: put two pen in garbagecan.",,,,,,,,,,,
+1795849703.921451,credit_step,ef0543a8-8128-4431-bf32-4033b413d482,,,,0.0,1.0,0.0,0.3,"1,0",,,,,,
+1795849703.9214568,credit_step,47e3f39a-262d-41cb-9fd7-a6ab432a5c2c,,,,1.0,-1.0,0.0,-0.3,"1,0",,,,,,
+1795849703.921458,credit_step,03590b5c-6ad3-452b-be1d-8a776517df8e,,,,1.0,-1.0,0.0,-0.3,"1,0",,,,,,
+1795849703.9214594,credit_verify,03590b5c-6ad3-452b-be1d-8a776517df8e,,,,,,,,,-0.3,-0.3,1.0,,,
+1795849703.9214652,credit_verify,ef0543a8-8128-4431-bf32-4033b413d482,,,,,,,,,0.3,0.3,1.0,,,
+1795849703.9214656,credit_verify,47e3f39a-262d-41cb-9fd7-a6ab432a5c2c,,,,,,,,,-0.3,-0.3,1.0,,,
+1795849703.9214666,credit,ef0543a8-8128-4431-bf32-4033b413d482,,,,,,,,,,,,0.3,"[True, False]","[['ef0543a8-8128-4431-bf32-4033b413d482'], ['47e3f39a-262d-41cb-9fd7-a6ab432a5c2c', '03590b5c-6ad3-452b-be1d-8a776517df8e']]"
+1795849703.9214668,credit,47e3f39a-262d-41cb-9fd7-a6ab432a5c2c,,,,,,,,,,,,-0.3,"[True, False]","[['ef0543a8-8128-4431-bf32-4033b413d482'], ['47e3f39a-262d-41cb-9fd7-a6ab432a5c2c', '03590b5c-6ad3-452b-be1d-8a776517df8e']]"
+1795849703.921467,credit,03590b5c-6ad3-452b-be1d-8a776517df8e,,,,,,,,,,,,-0.3,"[True, False]","[['ef0543a8-8128-4431-bf32-4033b413d482'], ['47e3f39a-262d-41cb-9fd7-a6ab432a5c2c', '03590b5c-6ad3-452b-be1d-8a776517df8e']]"
+1795849764.389807,retrieve,,2.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 2, a sidetable 1, and a sofa 1.
+Your task is to: put two vase in coffeetable.",,,,,,,,,,,
+1795849764.3940165,retrieve,,1.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 2, a coffeetable 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 2, a dresser 1, a garbagecan 1, a ottoman 1, and a sofa 1.
+Your task is to: put a newspaper in ottoman.",,,,,,,,,,,
+1795849919.3852644,credit_step,03590b5c-6ad3-452b-be1d-8a776517df8e,,,,2.0,1.0,-0.3,0.09,"1,0",,,,,,
+1795849919.3852792,credit_step,47e3f39a-262d-41cb-9fd7-a6ab432a5c2c,,,,2.0,1.0,-0.3,0.09,"1,0",,,,,,
+1795849919.3852823,credit_step,03590b5c-6ad3-452b-be1d-8a776517df8e,,,,3.0,-1.0,0.09,-0.237,"1,0",,,,,,
+1795849919.3852856,credit_verify,03590b5c-6ad3-452b-be1d-8a776517df8e,,,,,,,,,-0.237,-0.237,1.0,,,
+1795849919.3852994,credit_verify,47e3f39a-262d-41cb-9fd7-a6ab432a5c2c,,,,,,,,,0.09,0.09,1.0,,,
+1795849919.385302,credit,03590b5c-6ad3-452b-be1d-8a776517df8e,,,,,,,,,,,,-0.237,"[True, False]","[['03590b5c-6ad3-452b-be1d-8a776517df8e', '47e3f39a-262d-41cb-9fd7-a6ab432a5c2c', '0c841b0a-e312-4623-b01a-daf1b0535f52'], ['03590b5c-6ad3-452b-be1d-8a776517df8e', '0c841b0a-e312-4623-b01a-daf1b0535f52']]"
+1795849919.3853028,credit,47e3f39a-262d-41cb-9fd7-a6ab432a5c2c,,,,,,,,,,,,0.09,"[True, False]","[['03590b5c-6ad3-452b-be1d-8a776517df8e', '47e3f39a-262d-41cb-9fd7-a6ab432a5c2c', '0c841b0a-e312-4623-b01a-daf1b0535f52'], ['03590b5c-6ad3-452b-be1d-8a776517df8e', '0c841b0a-e312-4623-b01a-daf1b0535f52']]"
+1795849937.4593909,retrieve,,1.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a bed 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a desk 1, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, and a sidetable 1.
+Your task is to: put some book on desk.",,,,,,,,,,,
+1795849937.4670935,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a cool bread in diningtable.",,,,,,,,,,,
+1795850174.8008418,credit_step,47e3f39a-262d-41cb-9fd7-a6ab432a5c2c,,,,5.0,1.0,0.09,0.363,"1,1",,,,,,
+1795850174.8008506,credit_verify,47e3f39a-262d-41cb-9fd7-a6ab432a5c2c,,,,,,,,,0.363,0.363,1.0,,,
+1795850174.8008566,credit,47e3f39a-262d-41cb-9fd7-a6ab432a5c2c,,,,,,,,,,,,0.363,"[True, True]","[[], ['47e3f39a-262d-41cb-9fd7-a6ab432a5c2c', '3aabd054-ebba-433b-a952-aa261663aff3', 'c31a0dfc-dabb-40b7-a002-7e80a5b01a01']]"
+1795850193.7599823,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a countertop 2, a countertop 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 4, a handtowelholder 3, a handtowelholder 2, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.
+Your task is to: put some toiletpaper on toiletpaperhanger.",,,,,,,,,,,

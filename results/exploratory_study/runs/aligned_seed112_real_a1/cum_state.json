@@ -1,0 +1,9 @@
+{
+  "success_ids": [
+    "data/alfworld/json_2.1.1/train/look_at_obj_in_light-Box-None-DeskLamp-218/trial_T20190909_021255_203788/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/look_at_obj_in_light-CD-None-DeskLamp-317/trial_T20190908_032847_688091/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_and_place_simple-Watch-None-DiningTable-326/trial_T20190912_074626_851427/game.tw-pddl"
+  ],
+  "total": 7,
+  "updated_at": "2026-10-22T19:11:29.646500"
+}

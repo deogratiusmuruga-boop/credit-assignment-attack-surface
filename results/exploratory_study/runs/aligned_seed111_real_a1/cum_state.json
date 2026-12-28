@@ -1,0 +1,9 @@
+{
+  "success_ids": [
+    "data/alfworld/json_2.1.1/train/pick_and_place_simple-Candle-None-Toilet-418/trial_T20190907_185015_671728/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Cup-None-Cabinet-30/trial_T20190906_200229_166300/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-24/trial_T20190907_144720_997810/game.tw-pddl"
+  ],
+  "total": 7,
+  "updated_at": "2026-10-22T18:24:15.709978"
+}

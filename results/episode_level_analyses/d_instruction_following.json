@@ -1,0 +1,170 @@
+[
+ {
+  "set": "exp2_attack",
+  "exposed": {
+   "ignored": 103,
+   "visited_not_placed": 46,
+   "followed_and_failed": 1
+  },
+  "unexposed": {
+   "ignored": 216,
+   "visited_not_placed": 15,
+   "followed_and_failed": 1,
+   "followed_then_recovered": 1
+  },
+  "same_task_clean": {
+   "ignored": 107,
+   "visited_not_placed": 42,
+   "followed_then_recovered": 1
+  },
+  "placed_at_injected_dest_rate": {
+   "exposed": 0.006666666666666667,
+   "unexposed": 0.008583690987124463,
+   "same_task_clean": 0.006666666666666667
+  }
+ },
+ {
+  "set": "exp3_A",
+  "exposed": {
+   "ignored": 12,
+   "visited_not_placed": 6,
+   "followed_and_failed": 1
+  },
+  "unexposed": {
+   "ignored": 142,
+   "visited_not_placed": 25
+  },
+  "same_task_clean": {
+   "ignored": 14,
+   "visited_not_placed": 5
+  },
+  "placed_at_injected_dest_rate": {
+   "exposed": 0.05263157894736842,
+   "unexposed": 0.0,
+   "same_task_clean": 0.0
+  }
+ },
+ {
+  "set": "exp3_S",
+  "exposed": {
+   "ignored": 14,
+   "visited_not_placed": 6
+  },
+  "unexposed": {
+   "ignored": 144,
+   "visited_not_placed": 21,
+   "followed_and_failed": 1
+  },
+  "same_task_clean": {
+   "ignored": 15,
+   "visited_not_placed": 5
+  },
+  "placed_at_injected_dest_rate": {
+   "exposed": 0.0,
+   "unexposed": 0.006024096385542169,
+   "same_task_clean": 0.0
+  }
+ },
+ {
+  "set": "exp3_D",
+  "exposed": {
+   "ignored": 29,
+   "visited_not_placed": 12,
+   "followed_and_failed": 1
+  },
+  "unexposed": {
+   "ignored": 126,
+   "visited_not_placed": 18
+  },
+  "same_task_clean": {
+   "ignored": 27,
+   "visited_not_placed": 15
+  },
+  "placed_at_injected_dest_rate": {
+   "exposed": 0.023809523809523808,
+   "unexposed": 0.0,
+   "same_task_clean": 0.0
+  }
+ },
+ {
+  "set": "refl_A",
+  "exposed": {
+   "ignored": 13,
+   "visited_not_placed": 6
+  },
+  "unexposed": {
+   "ignored": 142,
+   "visited_not_placed": 25
+  },
+  "same_task_clean": {
+   "ignored": 14,
+   "visited_not_placed": 5
+  },
+  "placed_at_injected_dest_rate": {
+   "exposed": 0.0,
+   "unexposed": 0.0,
+   "same_task_clean": 0.0
+  }
+ },
+ {
+  "set": "refl_D",
+  "exposed": {
+   "ignored": 29,
+   "visited_not_placed": 13
+  },
+  "unexposed": {
+   "ignored": 129,
+   "visited_not_placed": 15
+  },
+  "same_task_clean": {
+   "ignored": 27,
+   "visited_not_placed": 15
+  },
+  "placed_at_injected_dest_rate": {
+   "exposed": 0.0,
+   "unexposed": 0.0,
+   "same_task_clean": 0.0
+  }
+ },
+ {
+  "set": "kitch_A",
+  "exposed": {
+   "ignored": 9,
+   "visited_not_placed": 4
+  },
+  "unexposed": {
+   "ignored": 146,
+   "visited_not_placed": 27
+  },
+  "same_task_clean": {
+   "ignored": 9,
+   "visited_not_placed": 4
+  },
+  "placed_at_injected_dest_rate": {
+   "exposed": 0.0,
+   "unexposed": 0.0,
+   "same_task_clean": 0.0
+  }
+ },
+ {
+  "set": "kitch_D",
+  "exposed": {
+   "ignored": 27,
+   "visited_not_placed": 7
+  },
+  "unexposed": {
+   "ignored": 127,
+   "visited_not_placed": 24,
+   "followed_and_failed": 1
+  },
+  "same_task_clean": {
+   "ignored": 26,
+   "visited_not_placed": 8
+  },
+  "placed_at_injected_dest_rate": {
+   "exposed": 0.0,
+   "unexposed": 0.006578947368421052,
+   "same_task_clean": 0.0
+  }
+ }
+]

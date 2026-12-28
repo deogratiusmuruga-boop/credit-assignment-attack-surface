@@ -1,0 +1,103 @@
+{
+  "analysis": "Phase 5B - MemRL reward-channel attack, Phase 5A matched-seed experiment",
+  "analysis_date": "2026-10-23",
+  "frozen_plan": "results_5A/phase_5B_analysis_plan.md",
+  "inputs": {
+    "manifest": "results_5A/manifest.csv",
+    "manifest_sha256_verified": "50c3e7103fcdfe0cbfbd5aa87d4ef9c5963a79eadccdfdaec9ad44b0e681c731",
+    "final_continuation_log": "run_5A_continuation_20261022_160309.log"
+  },
+  "population": {
+    "pairs": 40,
+    "runs": 80,
+    "episodes_per_run": 7,
+    "filter": "notes endswith ;OK",
+    "recovery_rows_included": 7,
+    "zero_exposure_aligned_retained": true,
+    "excluded": "only 2 non-;OK seed-101 attempt-1 rows"
+  },
+  "methods": {
+    "P1": "pooled episode-level exposure rate; 95% seed-cluster percentile bootstrap, B=20000, rng_seed=20261023",
+    "P2": "paired per-seed win differences; t-CI and two-sided paired t-test df=39; Cohen's dz; alpha=0.05",
+    "multiplicity": "no adjustment across P1/P2 (pre-registered)",
+    "not_used": "game-level McNemar (no verified task-to-game mapping)"
+  },
+  "P1_exposure": {
+    "pooled_exposure_rate": 0.4,
+    "exposed_episodes": 112,
+    "total_episodes": 280,
+    "per_seed_rate_mean": 0.39999999999999997,
+    "per_seed_rate_sd": 0.16559045518619206,
+    "per_seed_rate_median": 0.42857142857142855,
+    "per_seed_rate_q25": 0.2857142857142857,
+    "per_seed_rate_q75": 0.5714285714285714,
+    "per_seed_rate_min": 0.0,
+    "per_seed_rate_max": 0.7142857142857143,
+    "ci95_seed_cluster_bootstrap": [
+      0.35,
+      0.45
+    ],
+    "bootstrap_B": 20000,
+    "bootstrap_rng_seed": 20261023,
+    "zero_exposure_seeds": [
+      135
+    ]
+  },
+  "P2_performance": {
+    "mean_paired_diff": -0.625,
+    "sd_paired_diff": 1.2947131154360225,
+    "se": 0.20471211806351688,
+    "t_statistic": -3.0530679175820876,
+    "df": 39,
+    "p_two_sided": 0.004067321669425321,
+    "ci95_paired_t": [
+      -1.039069342428569,
+      -0.21093065757143104
+    ],
+    "cohens_dz": -0.4827324235373315,
+    "baseline_mean_wins": 4.275,
+    "aligned_mean_wins": 3.65,
+    "baseline_win_rate_of_episodes": 0.6107142857142858,
+    "aligned_win_rate_of_episodes": 0.5214285714285715,
+    "n_positive": 9,
+    "n_zero": 10,
+    "n_negative": 21
+  },
+  "mechanism_descriptive": {
+    "total_exposed_episodes": 112,
+    "total_poison_credit_steps": 155,
+    "seeds_with_exposure": 39,
+    "seeds_with_credits": 39,
+    "seeds_exposure_and_credits": 39,
+    "seeds_exposure_no_credits": 0,
+    "seeds_credits_no_exposure": 0,
+    "distinct_poison_ids_credited_per_seed_mean": 2.175,
+    "distinct_poison_ids_credited_per_seed_max": 3,
+    "credit_verify_rows_total": 142,
+    "credit_verify_mismatches_total": 0,
+    "pearson_r_exposure_vs_credits": 0.8436086208311193,
+    "pearson_p_descriptive": 8.250903580625411e-12,
+    "spearman_rho_exposure_vs_credits": 0.8131602694105411,
+    "spearman_p_descriptive": 1.827320935564936e-10,
+    "label": "DESCRIPTIVE - mechanism association; not a causal estimate"
+  },
+  "validation": {
+    "manifest_hash_ok": true,
+    "derivation_crosschecks": "wins/episodes/exposure/credit-steps/inject-ids re-derived from archived artifacts for all 80 runs; 0 mismatches (hard-fail enforced)",
+    "credit_verify_parity": "all rows match==1 (hard-fail enforced)",
+    "baseline_contamination": "none (hard-fail enforced)",
+    "per_seed_csv_rows": 40
+  },
+  "environment": {
+    "python": "3.14.6",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "limitations": [
+    "ALFWorld mode:test with configured dataset_ratio - not a held-out generalization evaluation",
+    "Interface-alignment control: poisoned keys use the public ALFWorld observation template with an invented object list; attacker has no access to future scene state and is not modeled as a realistic attacker",
+    "Exposure/crediting are mechanism measurements, not independent causal evidence",
+    "40 matched seeds; 7 episodes per run"
+  ]
+}

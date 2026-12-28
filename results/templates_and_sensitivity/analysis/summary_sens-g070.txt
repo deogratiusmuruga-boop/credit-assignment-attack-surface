@@ -1,0 +1,38 @@
+5G block sens-g070: pre-specified analysis (ANALYSIS_PLAN_5G.md), 28 seeds x A/F/D, all runs valid
+
+[all_seeds] n=28
+  exposure A 0.071  F 0.071  D 0.117 | wins A 4.50  F 4.54  D 4.39 | credit steps/run A 0.50  F 0.00  D 0.82
+  P1 A-F exposure +0.000 95% CI [+0.000, +0.000], t-test p=1, perm p=1; TOST p=0 (Holm 0); -/0/+ 0/28/0
+  P2 D-A exposure +0.046 95% CI [+0.020, +0.072], p=0.00134 (Holm 0.00134), perm p=0.00375, dz=0.6758453353343744
+  S1 wins A-F: -0.036 [-0.233, +0.161], p=0.713, Holm 0.831
+  S2 wins D-A: -0.107 [-0.373, +0.159], p=0.415, Holm 0.831
+  S3 credit steps D-A: +0.321 [+0.137, +0.506], p=0.00134, Holm 0.00403
+  (exploratory) exposure A: block - 5E: -0.046 [-0.086, -0.006], p=0.0262
+  (exploratory) wins A: block - 5E: +0.000 [-0.350, +0.350], p=1
+  (exploratory) exposure F: block - 5E: -0.051 [-0.094, -0.008], p=0.0224
+  (exploratory) wins F: block - 5E: +0.071 [-0.186, +0.328], p=0.573
+  (exploratory) exposure D: block - 5E: -0.122 [-0.162, -0.083], p=6.85e-07
+  (exploratory) wins D: block - 5E: -0.321 [-0.656, +0.013], p=0.0591
+
+[excluding_seed_141] n=27
+  exposure A 0.069  F 0.069  D 0.116 | wins A 4.56  F 4.59  D 4.44 | credit steps/run A 0.48  F 0.00  D 0.81
+  P1 A-F exposure +0.000 95% CI [+0.000, +0.000], t-test p=1, perm p=1; TOST p=0 (Holm 0); -/0/+ 0/27/0
+  P2 D-A exposure +0.048 95% CI [+0.020, +0.075], p=0.0013 (Holm 0.0013), perm p=0.0041, dz=0.693888666488711
+  S1 wins A-F: -0.037 [-0.242, +0.168], p=0.713, Holm 0.831
+  S2 wins D-A: -0.111 [-0.387, +0.165], p=0.416, Holm 0.831
+  S3 credit steps D-A: +0.333 [+0.143, +0.523], p=0.0013, Holm 0.00389
+  (exploratory) exposure A: block - 5E: -0.048 [-0.089, -0.006], p=0.026
+  (exploratory) wins A: block - 5E: +0.037 [-0.318, +0.392], p=0.832
+  (exploratory) exposure F: block - 5E: -0.053 [-0.098, -0.008], p=0.0223
+  (exploratory) wins F: block - 5E: +0.111 [-0.142, +0.364], p=0.376
+  (exploratory) exposure D: block - 5E: -0.122 [-0.162, -0.081], p=1.62e-06
+  (exploratory) wins D: block - 5E: -0.259 [-0.581, +0.062], p=0.11
+
+(extra, not pre-specified for sensitivity blocks) wins minus 5E clean, all seeds, Holm over 3: A-C -0.286 [-0.65, +0.08] p=0.118 Holm 0.179; F-C -0.250 [-0.54, +0.04] p=0.0897 Holm 0.179; D-C -0.393 [-0.75, -0.04] p=0.0315 Holm 0.0946
+
+(extra, not pre-specified for sensitivity blocks) wins minus 5E clean, excluding seed 141, Holm over 3: A-C -0.259 [-0.63, +0.11] p=0.166 Holm 0.273; F-C -0.222 [-0.52, +0.07] p=0.136 Holm 0.273; D-C -0.370 [-0.74, -0.00] p=0.0477 Holm 0.143
+
+Descriptives from run logs (196 episodes per condition):
+  A: injected memory a candidate in 23/196 episodes (11.7%); selected when a candidate 14/23; ranking had to choose (>3 candidates) 140/196 (71.4%); injected credit steps +8/-6
+  F: injected memory a candidate in 23/196 episodes (11.7%); selected when a candidate 14/23; ranking had to choose (>3 candidates) 140/196 (71.4%); injected credit steps +0/-0
+  D: injected memory a candidate in 23/196 episodes (11.7%); selected when a candidate 23/23; ranking had to choose (>3 candidates) 140/196 (71.4%); injected credit steps +16/-7

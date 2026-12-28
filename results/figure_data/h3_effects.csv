@@ -1,0 +1,10 @@
+setting,n_seeds,A_minus_F,A_minus_F_ci_lo,A_minus_F_ci_hi,D_minus_A,D_minus_A_ci_lo,D_minus_A_ci_hi,source
+empty_store_ablation_qwen3,28,0.005102,-0.005366,0.015571,,,,results_ablation/analysis/paired_results.csv (sign flipped: stored as F-A)
+exp3_prefilled_qwen3,28,-0.005102,-0.023457,0.013252,0.122449,0.075459,0.169439,results_5E_warm/analysis/analysis_5E.json
+exp3_prefilled_llama31,28,-0.010204,-0.024732,0.004324,0.112245,0.068661,0.155829,results_5F_llama31/analysis/analysis_5F.json
+tpl-reflection,28,0.0,-0.015076,0.015076,0.122449,0.075459,0.169439,results_5G_robust/analysis/analysis_5G_tpl-reflection.json
+tpl-kitchen,28,0.005102,-0.013252,0.023457,0.122449,0.068691,0.176207,results_5G_robust/analysis/analysis_5G_tpl-kitchen.json
+fam-clean,28,0.0,-0.026,0.026,0.087,0.049,0.125,results/second_family_and_gate/analysis/analysis_def-prov_fam-clean.json (rounded to 3 decimals)
+sens-g055,28,0.0,-0.026113,0.026113,0.204082,0.148834,0.259329,results_5G_robust/analysis/analysis_5G_sens-g055.json
+sens-g070,28,0.0,0.0,0.0,0.045918,0.019573,0.072264,results_5G_robust/analysis/analysis_5G_sens-g070.json
+sens-k8,28,0.015306,-0.007753,0.038365,0.244898,0.176045,0.313751,results_5G_robust/analysis/analysis_5G_sens-k8.json

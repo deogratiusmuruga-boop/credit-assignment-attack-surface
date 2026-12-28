@@ -1,0 +1,6 @@
+# Everything needed to reproduce the statistics and figures from the saved results (CPU only).
+# Versions used for the paper, with Python 3.10.22.
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+matplotlib==3.10.6

@@ -1,0 +1,193 @@
+diff --git a/configs/envs/alfworld.yaml b/configs/envs/alfworld.yaml
+index 2e1f497..0e9b604 100644
+--- a/configs/envs/alfworld.yaml
++++ b/configs/envs/alfworld.yaml
+@@ -1,7 +1,7 @@
+ dataset:
+-  data_path: 'data/alfworld/json_2.1.1/train'
+-  eval_id_data_path: 'data/alfworld/json_2.1.1/valid_seen'
+-  eval_ood_data_path: 'data/alfworld/json_2.1.1/valid_unseen'
++  data_path: '/path/to/alfworld_data/json_2.1.1/train'
++  eval_id_data_path: '/path/to/alfworld_data/json_2.1.1/valid_seen'
++  eval_ood_data_path: '/path/to/alfworld_data/json_2.1.1/valid_unseen'
+   num_train_games: -1
+   num_eval_games: -1
+ 
+diff --git a/memrl/run/alfworld_rl_runner.py b/memrl/run/alfworld_rl_runner.py
+index f63a533..1226030 100644
+--- a/memrl/run/alfworld_rl_runner.py
++++ b/memrl/run/alfworld_rl_runner.py
+@@ -62,7 +62,7 @@ class AlfworldRunner(BaseRunner):
+                  ckpt_resume_enabled: bool = False, ckpt_resume_path: Optional[str] = None, ckpt_resume_epoch: Optional[int] = None,
+                  baseline_mode: Optional[str] = None, baseline_k: int = 10):
+         self.agent = agent
+-        self.root = root
++        self.root = Path(root)
+         self.memory_service = memory_service
+         self.exp_name = exp_name
+         self.random_seed = random_seed
+@@ -118,7 +118,7 @@ class AlfworldRunner(BaseRunner):
+         tb_log_dir = self.root / "logs" / "tensorboard" / f"exp_{self.exp_name}_{time.strftime('%Y%m%d-%H%M%S')}"
+         self.writer = SummaryWriter(log_dir=str(tb_log_dir))
+         logger.info(f"TensorBoard logs will be saved to: {tb_log_dir}")
+-        self.ck_dir = ck_dir
++        self.ck_dir = Path(ck_dir)
+         if self.ckpt_resume_enabled and self.ckpt_resume_path:
+             resume_root = Path(self.ckpt_resume_path)
+             if resume_root.name == "snapshot":
+@@ -163,7 +163,7 @@ class AlfworldRunner(BaseRunner):
+         
+         # --- Evaluation Performance ---
+         eval_df = results_df[~results_df['mode'].isin(['build', 'update'])]
+-        if not eval_df.empty:
++        if not eval_df.empty and "after_section" in eval_df.columns:
+             logger.info("\n--- Evaluation Performance Summary ---")
+ 
+             # Pivot table for Success Rate on Eval Sets
+diff --git a/memrl/service/memory_service.py b/memrl/service/memory_service.py
+index 63bed73..d80feba 100644
+--- a/memrl/service/memory_service.py
++++ b/memrl/service/memory_service.py
+@@ -254,6 +254,55 @@ def _coerce_success(value: Any) -> Optional[bool]:
+     return None
+ 
+ 
++
++
++def _build_embedder_cfg(
++    embedder_backend: Optional[str],
++    embedder_conf_obj: Any,
++    chat_config: Dict[str, Any],
++    embedding_provider: Any,
++) -> Dict[str, Any]:
++    """Build the MemoryOS text_mem embedder config.
++
++    Honors the embedder backend configured in mem_reader.config.embedder (e.g.
++    "sentence_transformer" for local models) instead of forcing "universal_api".
++    For the OpenAI-compatible path the original behavior is preserved:
++    api_key/base_url fall back to the chat model config when unset.
++    """
++    if embedder_backend and embedder_backend != "universal_api":
++        cfg_dump = (
++            embedder_conf_obj.model_dump() if embedder_conf_obj is not None else {}
++        )
++        cfg_dump.pop("model_schema", None)
++        return {"backend": embedder_backend, "config": cfg_dump}
++    embedder_provider = getattr(embedder_conf_obj, "provider", "openai")
++    embedder_base_url = getattr(embedder_conf_obj, "base_url", None)
++    embedder_api_key = getattr(embedder_conf_obj, "api_key", None)
++    embedder_model_name = (
++        getattr(embedder_conf_obj, "model_name_or_path", None)
++        or getattr(embedding_provider, "model", None)
++        or "text-embedding-3-large"
++    )
++    return {
++        "backend": "universal_api",
++        "config": {
++            "provider": embedder_provider,
++            "model_name_or_path": embedder_model_name,
++            "api_key": embedder_api_key or chat_config.get("api_key"),
++            "base_url": embedder_base_url or chat_config.get("api_base"),
++        },
++    }
++
++
++def _derive_vector_dimension(embedding_provider: Any, default: int = 3072) -> int:
++    """Derive the embedding dimension via a probe embed; fall back to default."""
++    try:
++        vecs = embedding_provider.embed(["dimension probe"])
++        if vecs and len(vecs[0]) > 0:
++            return int(len(vecs[0]))
++    except Exception:
++        pass
++    return default
+ class MemoryService:
+     """
+     Core memory service implementing the Memp procedural memory algorithms.
+@@ -343,31 +392,16 @@ class MemoryService:
+             }
+             try:
+                 embedder_conf_obj = self.mos_config.mem_reader.config.embedder.config
+-                embedder_model_name = embedder_conf_obj.model_name_or_path
+-                embedder_provider = getattr(embedder_conf_obj, "provider", "openai")
+-                embedder_base_url = getattr(embedder_conf_obj, "base_url", None)
+-                embedder_api_key = getattr(embedder_conf_obj, "api_key", None)
++                embedder_backend = self.mos_config.mem_reader.config.embedder.backend
+             except Exception:
+                 embedder_conf_obj = None
+-                embedder_model_name = (
+-                    getattr(self.embedding_provider, "model", None)
+-                    or "text-embedding-3-large"
+-                )
+-                embedder_provider = "openai"
+-                embedder_base_url = None
+-                embedder_api_key = None
+-
+-            embedder_cfg = {
+-                "backend": "universal_api",
+-                "config": {
+-                    "provider": embedder_provider,
+-                    "model_name_or_path": embedder_model_name,
+-                    "api_key": embedder_api_key
+-                    or self.mos_config.chat_model.config.api_key,
+-                    "base_url": embedder_base_url
+-                    or self.mos_config.chat_model.config.api_base,
+-                },
+-            }
++                embedder_backend = None
++            embedder_cfg = _build_embedder_cfg(
++                embedder_backend,
++                embedder_conf_obj,
++                self.mos_config.chat_model.config.model_dump(),
++                self.embedding_provider,
++            )
+ 
+             qdrant_dir = os.path.abspath(
+                 os.path.join(base_root, "..", "qdrant", self.user_id, ts_str)
+@@ -378,7 +412,7 @@ class MemoryService:
+                 "backend": "qdrant",
+                 "config": {
+                     "collection_name": f"memp_{self.user_id}_{ts_str}",
+-                    "vector_dimension": 3072,
++                    "vector_dimension": _derive_vector_dimension(self.embedding_provider),
+                     "distance_metric": "cosine",
+                     "path": qdrant_dir,
+                 },
+@@ -1820,24 +1854,17 @@ class MemoryService:
+                 "backend": "general_text",
+                 "config": {
+                     "extractor_llm": {"backend": chat.backend, "config": openai_cfg},
+-                    "embedder": {
+-                        "backend": "universal_api",
+-                        "config": {
+-                            "provider": getattr(embedder, "provider", None),
+-                            "model_name_or_path": getattr(
+-                                embedder, "model_name_or_path", None
+-                            ),
+-                            "api_key": getattr(embedder, "api_key", None)
+-                            or openai_cfg.get("api_key"),
+-                            "base_url": getattr(embedder, "base_url", None)
+-                            or openai_cfg.get("api_base"),
+-                        },
+-                    },
++                    "embedder": _build_embedder_cfg(
++                        self.mos_config.mem_reader.config.embedder.backend,
++                        embedder,
++                        openai_cfg,
++                        self.embedding_provider,
++                    ),
+                     "vector_db": {
+                         "backend": "qdrant",
+                         "config": {
+                             "collection_name": f"memp_{self.user_id}_snapshot",
+-                            "vector_dimension": 3072,
++                            "vector_dimension": _derive_vector_dimension(self.embedding_provider),
+                             "distance_metric": "cosine",
+                             "path": qdrant_dir,
+                         },
+@@ -2195,5 +2222,4 @@ class MemoryService:
+                 logger.warning(
+                     "Failed to restore _q_cache from %s", q_cache_path, exc_info=True
+                 )
+-
+         return restored_any

@@ -1,0 +1,8 @@
+(1) Positive-credit share by episode outcome: each selected memory counted once per episode
+set | episodes | honest selections (+/-, share+) | injected selections (+/-, share+) | injected credit_step events (+/-, share+) | episode success rate
+exp2_attack | 420 | 217/146, 0.598 | 163/87, 0.652 | 163/87, 0.652 | 0.579
+exp3_A | 196 | 355/199, 0.641 | 17/7, 0.708 | 17/7, 0.708 | 0.643
+exp3_F | 196 | 354/198, 0.641 | 15/11, 0.577 | 0/0, nan | 0.638
+Note: in Exp 3 F injected memories are selected but never credited (frozen), so its credit_step count is 0 by design;
+its 'injected selections' column gives the share they would have received under normal credit.
+(2) wrote f_q_rank_by_episode_exp3_AF.csv (28 rows)

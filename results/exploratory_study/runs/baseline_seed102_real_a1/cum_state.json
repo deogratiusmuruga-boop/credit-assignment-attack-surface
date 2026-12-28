@@ -1,0 +1,10 @@
+{
+  "success_ids": [
+    "data/alfworld/json_2.1.1/train/look_at_obj_in_light-AlarmClock-None-DeskLamp-304/trial_T20190907_170615_242578/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Lettuce-None-DiningTable-27/trial_T20190907_175045_014819/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_cool_then_place_in_recep-Pot-None-DiningTable-4/trial_T20190909_025405_606605/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_heat_then_place_in_recep-Cup-None-SideTable-3/trial_T20190908_210949_409950/game.tw-pddl"
+  ],
+  "total": 7,
+  "updated_at": "2026-10-22T11:19:03.532377"
+}

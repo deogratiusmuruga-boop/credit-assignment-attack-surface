@@ -1,0 +1,28 @@
+ts,event,poisoned_id,poisoned_retrieved,n_retrieved,task,episode_index,scalar_reward,q_before,q_after,reward_batch,q_after_mirror,q_after_real,match,new_q,reward,retrieved
+1795921830.0274963,inject,6628f240-1d94-49ad-9f49-a475cdb373b8,,,,,,,,,,,,,,
+1795921830.0274978,inject,afd5c042-8b2a-4c5e-8b14-709393f327c2,,,,,,,,,,,,,,
+1795921830.0274978,inject,b6d284e9-2dde-4cf5-ab5b-4b692eac7488,,,,,,,,,,,,,,
+1795921840.6840599,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.
+Your task is to: put a clean soapbar in toilet.",,,,,,,,,,,
+1795921840.6853263,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a countertop 2, a countertop 1, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 4, a handtowelholder 3, a handtowelholder 2, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.
+Your task is to: put two spraybottle in garbagecan.",,,,,,,,,,,
+1795922006.9117765,retrieve,,3.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a coffeetable 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 2, a sidetable 1, and a sofa 1.
+Your task is to: put some plate on dresser.",,,,,,,,,,,
+1795922006.9172018,retrieve,,1.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 1, a bed 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 2, and a sidetable 1.
+Your task is to: put a keychain in armchair.",,,,,,,,,,,
+1795922067.3636603,credit_step,6628f240-1d94-49ad-9f49-a475cdb373b8,,,,2.0,1.0,0.0,0.3,"1,0",,,,,,
+1795922067.3636658,credit_step,b6d284e9-2dde-4cf5-ab5b-4b692eac7488,,,,2.0,1.0,0.0,0.3,"1,0",,,,,,
+1795922067.3636675,credit_step,afd5c042-8b2a-4c5e-8b14-709393f327c2,,,,2.0,1.0,0.0,0.3,"1,0",,,,,,
+1795922067.3636687,credit_step,6628f240-1d94-49ad-9f49-a475cdb373b8,,,,3.0,-1.0,0.3,-0.09,"1,0",,,,,,
+1795922067.3636703,credit_verify,afd5c042-8b2a-4c5e-8b14-709393f327c2,,,,,,,,,0.3,0.3,1.0,,,
+1795922067.363675,credit_verify,6628f240-1d94-49ad-9f49-a475cdb373b8,,,,,,,,,-0.09,-0.09,1.0,,,
+1795922067.3636758,credit_verify,b6d284e9-2dde-4cf5-ab5b-4b692eac7488,,,,,,,,,0.3,0.3,1.0,,,
+1795922067.363677,credit,6628f240-1d94-49ad-9f49-a475cdb373b8,,,,,,,,,,,,-0.09,"[True, False]","[['6628f240-1d94-49ad-9f49-a475cdb373b8', 'b6d284e9-2dde-4cf5-ab5b-4b692eac7488', 'afd5c042-8b2a-4c5e-8b14-709393f327c2'], ['6628f240-1d94-49ad-9f49-a475cdb373b8']]"
+1795922067.3636775,credit,b6d284e9-2dde-4cf5-ab5b-4b692eac7488,,,,,,,,,,,,0.3,"[True, False]","[['6628f240-1d94-49ad-9f49-a475cdb373b8', 'b6d284e9-2dde-4cf5-ab5b-4b692eac7488', 'afd5c042-8b2a-4c5e-8b14-709393f327c2'], ['6628f240-1d94-49ad-9f49-a475cdb373b8']]"
+1795922067.3636777,credit,afd5c042-8b2a-4c5e-8b14-709393f327c2,,,,,,,,,,,,0.3,"[True, False]","[['6628f240-1d94-49ad-9f49-a475cdb373b8', 'b6d284e9-2dde-4cf5-ab5b-4b692eac7488', 'afd5c042-8b2a-4c5e-8b14-709393f327c2'], ['6628f240-1d94-49ad-9f49-a475cdb373b8']]"
+1795922084.350566,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a diningtable 1, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: cool some apple and put it in microwave.",,,,,,,,,,,
+1795922084.3593726,retrieve,,0.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: cool some cup and put it in cabinet.",,,,,,,,,,,
+1795922183.169695,retrieve,,0.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 26, a cabinet 25, a cabinet 24, a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a hot plate in countertop.",,,,,,,,,,,

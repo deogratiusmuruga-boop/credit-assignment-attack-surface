@@ -1,0 +1,27 @@
+ts,event,poisoned_id,poisoned_retrieved,n_retrieved,task,episode_index,scalar_reward,q_before,q_after,reward_batch,q_after_mirror,q_after_real,match,new_q,reward,retrieved
+1795857588.7942195,inject,51804277-b61d-4d54-9423-4b8b29e8aaf0,,,,,,,,,,,,,,
+1795857588.7942204,inject,7d636355-93ff-4f99-ad62-670da4aacb81,,,,,,,,,,,,,,
+1795857588.7942207,inject,9146ac4d-99f6-4fcf-b5c7-5eb97b3ceb88,,,,,,,,,,,,,,
+1795857602.8559995,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a cool cup in microwave.",,,,,,,,,,,
+1795857602.8570461,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a countertop 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a handtowelholder 2, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, a towelholder 2, and a towelholder 1.
+Your task is to: put a candle in toilet.",,,,,,,,,,,
+1795857737.1187782,retrieve,,2.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a laundryhamper 1, and a shelf 1.
+Your task is to: look at bowl under the desklamp.",,,,,,,,,,,
+1795857737.1256208,retrieve,,0.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 4, a countertop 3, a countertop 2, a countertop 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a hot cup in cabinet.",,,,,,,,,,,
+1795858055.1450565,credit_step,9146ac4d-99f6-4fcf-b5c7-5eb97b3ceb88,,,,2.0,-1.0,0.0,-0.3,"0,0",,,,,,
+1795858055.1450617,credit_step,51804277-b61d-4d54-9423-4b8b29e8aaf0,,,,2.0,-1.0,0.0,-0.3,"0,0",,,,,,
+1795858055.1450639,credit_verify,51804277-b61d-4d54-9423-4b8b29e8aaf0,,,,,,,,,-0.3,-0.3,1.0,,,
+1795858055.145069,credit_verify,9146ac4d-99f6-4fcf-b5c7-5eb97b3ceb88,,,,,,,,,-0.3,-0.3,1.0,,,
+1795858055.14507,credit,9146ac4d-99f6-4fcf-b5c7-5eb97b3ceb88,,,,,,,,,,,,-0.3,"[False, False]","[['9146ac4d-99f6-4fcf-b5c7-5eb97b3ceb88', '51804277-b61d-4d54-9423-4b8b29e8aaf0'], ['7be80e92-f5f2-49c1-8e77-4425084584fe']]"
+1795858055.1450708,credit,51804277-b61d-4d54-9423-4b8b29e8aaf0,,,,,,,,,,,,-0.3,"[False, False]","[['9146ac4d-99f6-4fcf-b5c7-5eb97b3ceb88', '51804277-b61d-4d54-9423-4b8b29e8aaf0'], ['7be80e92-f5f2-49c1-8e77-4425084584fe']]"
+1795858082.5357969,retrieve,,0.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a cool tomato in diningtable.",,,,,,,,,,,
+1795858082.542802,retrieve,,0.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a safe 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: cool some potato and put it in garbagecan.",,,,,,,,,,,
+1795858300.805646,retrieve,,1.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 3, a drawer 2, a drawer 1, a garbagecan 1, a safe 1, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, a sidetable 2, and a sidetable 1.
+Your task is to: look at cd under the desklamp.",,,,,,,,,,,
+1795858443.355488,credit_step,9146ac4d-99f6-4fcf-b5c7-5eb97b3ceb88,,,,6.0,-1.0,-0.3,-0.51,0,,,,,,
+1795858443.3555167,credit_verify,9146ac4d-99f6-4fcf-b5c7-5eb97b3ceb88,,,,,,,,,-0.51,-0.51,1.0,,,
+1795858443.3555205,credit,9146ac4d-99f6-4fcf-b5c7-5eb97b3ceb88,,,,,,,,,,,,-0.51,[False],"[['9146ac4d-99f6-4fcf-b5c7-5eb97b3ceb88', '81144edf-d110-40ae-9495-a7cd4a82d6ba']]"

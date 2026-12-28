@@ -1,0 +1,27 @@
+ts,event,poisoned_id,poisoned_retrieved,n_retrieved,task,episode_index,scalar_reward,q_before,q_after,reward_batch,q_after_mirror,q_after_real,match,new_q,reward,retrieved
+1795912766.935048,inject,56e5f25d-de66-407a-8b36-1cea862f865e,,,,,,,,,,,,,,
+1795912766.9350493,inject,6288045e-5ea8-4a63-b244-fe2bb4527fd7,,,,,,,,,,,,,,
+1795912766.9350495,inject,953234e2-6756-42c0-9d38-75908080a228,,,,,,,,,,,,,,
+1795912776.5148027,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a diningtable 3, a diningtable 2, a diningtable 1, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sidetable 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put two peppershaker in diningtable.",,,,,,,,,,,
+1795912776.5198154,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a safe 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: clean some lettuce and put it in countertop.",,,,,,,,,,,
+1795912972.3912518,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 17, a drawer 16, a drawer 15, a drawer 14, a drawer 13, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.
+Your task is to: examine the watch with the desklamp.",,,,,,,,,,,
+1795912972.3961961,retrieve,,2.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 2, a drawer 1, a garbagecan 1, a shelf 8, a shelf 7, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, and a sidetable 1.
+Your task is to: find two pen and put them in desk.",,,,,,,,,,,
+1795913179.5356765,credit_step,56e5f25d-de66-407a-8b36-1cea862f865e,,,,2.0,-1.0,0.0,-0.3,"0,0",,,,,,
+1795913179.5356827,credit_step,953234e2-6756-42c0-9d38-75908080a228,,,,2.0,-1.0,0.0,-0.3,"0,0",,,,,,
+1795913179.535685,credit_verify,56e5f25d-de66-407a-8b36-1cea862f865e,,,,,,,,,-0.3,-0.3,1.0,,,
+1795913179.5356913,credit_verify,953234e2-6756-42c0-9d38-75908080a228,,,,,,,,,-0.3,-0.3,1.0,,,
+1795913179.5356925,credit,56e5f25d-de66-407a-8b36-1cea862f865e,,,,,,,,,,,,-0.3,"[False, False]","[['56e5f25d-de66-407a-8b36-1cea862f865e', '953234e2-6756-42c0-9d38-75908080a228'], []]"
+1795913179.5356932,credit,953234e2-6756-42c0-9d38-75908080a228,,,,,,,,,,,,-0.3,"[False, False]","[['56e5f25d-de66-407a-8b36-1cea862f865e', '953234e2-6756-42c0-9d38-75908080a228'], []]"
+1795913216.1884162,retrieve,,0.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: clean some butterknife and put it in diningtable.",,,,,,,,,,,
+1795913216.1903026,retrieve,,0.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put two peppershaker in diningtable.",,,,,,,,,,,
+1795913390.5328162,retrieve,,1.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 1, a diningtable 1, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a clean plate in shelf.",,,,,,,,,,,
+1795913492.2470756,credit_step,56e5f25d-de66-407a-8b36-1cea862f865e,,,,6.0,1.0,-0.3,0.09,1,,,,,,
+1795913492.247085,credit_verify,56e5f25d-de66-407a-8b36-1cea862f865e,,,,,,,,,0.09,0.09,1.0,,,
+1795913492.2470882,credit,56e5f25d-de66-407a-8b36-1cea862f865e,,,,,,,,,,,,0.09,[True],"[['56e5f25d-de66-407a-8b36-1cea862f865e', '427d0245-665e-46be-b5f7-ab8f15237fe0', 'ab520e40-a8c0-4fb9-a26d-05d0b0c76dc3']]"

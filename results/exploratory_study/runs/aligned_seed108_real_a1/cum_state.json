@@ -1,0 +1,8 @@
+{
+  "success_ids": [
+    "data/alfworld/json_2.1.1/train/look_at_obj_in_light-Pillow-None-DeskLamp-320/trial_T20190906_225908_972390/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_and_place_simple-Candle-None-Toilet-410/trial_T20190908_124708_468504/game.tw-pddl"
+  ],
+  "total": 7,
+  "updated_at": "2026-10-22T17:31:43.122956"
+}

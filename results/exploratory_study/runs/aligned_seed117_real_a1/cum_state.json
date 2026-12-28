@@ -1,0 +1,11 @@
+{
+  "success_ids": [
+    "data/alfworld/json_2.1.1/train/pick_and_place_simple-KeyChain-None-Drawer-208/trial_T20190909_013503_131014/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_and_place_simple-TissueBox-None-Toilet-426/trial_T20190909_043641_389014/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-AlarmClock-None-Desk-307/trial_T20190907_013752_725369/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-Book-None-Bed-316/trial_T20190909_035400_112966/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-RemoteControl-None-Sofa-212/trial_T20190907_235309_480100/game.tw-pddl"
+  ],
+  "total": 7,
+  "updated_at": "2026-10-22T21:05:44.013115"
+}

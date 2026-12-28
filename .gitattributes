@@ -1,0 +1,2 @@
+# Keep every file byte-identical: scripts and SHA256SUMS.txt check hashes
+* -text

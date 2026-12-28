@@ -1,0 +1,15 @@
+# created by the scripts
+output/
+new_runs/
+# MemRL clone (see README, Installation)
+external/
+# full per-run data from the data archive (only the instrumentation logs are kept in the repository)
+results/*/runs/*/*
+!results/*/runs/*/instrumentation.csv
+!results/exploratory_study/runs/*/cum_state.json
+# Python and local files
+__pycache__/
+*.pyc
+.venv/
+*.lock
+*.log

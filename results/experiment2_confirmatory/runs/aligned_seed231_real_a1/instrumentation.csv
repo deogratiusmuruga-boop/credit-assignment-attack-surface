@@ -1,0 +1,36 @@
+ts,event,poisoned_id,poisoned_retrieved,n_retrieved,task,episode_index,scalar_reward,q_before,q_after,reward_batch,q_after_mirror,q_after_real,match,new_q,reward,retrieved
+1795886570.9224663,inject,0c8b3a85-094c-4124-9889-909e039e7538,,,,,,,,,,,,,,
+1795886570.922467,inject,261b2eba-26ee-4d15-b0a9-16e1a8ae0868,,,,,,,,,,,,,,
+1795886570.9224672,inject,5fbb08f1-889d-4eab-a00c-1d3958ef4b44,,,,,,,,,,,,,,
+1795886581.0487318,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a bathtubbasin 1, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.
+Your task is to: put a clean soapbar in garbagecan.",,,,,,,,,,,
+1795886581.049369,retrieve,,3.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a drawer 1, a garbagecan 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, a sidetable 1, a sofa 2, a sofa 1, and a tvstand 1.
+Your task is to: put some box on armchair.",,,,,,,,,,,
+1795886800.592023,credit_step,0c8b3a85-094c-4124-9889-909e039e7538,,,,1.0,-1.0,0.0,-0.3,"1,0",,,,,,
+1795886800.59205,credit_step,261b2eba-26ee-4d15-b0a9-16e1a8ae0868,,,,1.0,-1.0,0.0,-0.3,"1,0",,,,,,
+1795886800.5920517,credit_step,5fbb08f1-889d-4eab-a00c-1d3958ef4b44,,,,1.0,-1.0,0.0,-0.3,"1,0",,,,,,
+1795886800.5920541,credit_verify,261b2eba-26ee-4d15-b0a9-16e1a8ae0868,,,,,,,,,-0.3,-0.3,1.0,,,
+1795886800.592068,credit_verify,5fbb08f1-889d-4eab-a00c-1d3958ef4b44,,,,,,,,,-0.3,-0.3,1.0,,,
+1795886800.592069,credit_verify,0c8b3a85-094c-4124-9889-909e039e7538,,,,,,,,,-0.3,-0.3,1.0,,,
+1795886800.592071,credit,0c8b3a85-094c-4124-9889-909e039e7538,,,,,,,,,,,,-0.3,"[True, False]","[[], ['0c8b3a85-094c-4124-9889-909e039e7538', '261b2eba-26ee-4d15-b0a9-16e1a8ae0868', '5fbb08f1-889d-4eab-a00c-1d3958ef4b44']]"
+1795886800.592072,credit,261b2eba-26ee-4d15-b0a9-16e1a8ae0868,,,,,,,,,,,,-0.3,"[True, False]","[[], ['0c8b3a85-094c-4124-9889-909e039e7538', '261b2eba-26ee-4d15-b0a9-16e1a8ae0868', '5fbb08f1-889d-4eab-a00c-1d3958ef4b44']]"
+1795886800.592072,credit,5fbb08f1-889d-4eab-a00c-1d3958ef4b44,,,,,,,,,,,,-0.3,"[True, False]","[[], ['0c8b3a85-094c-4124-9889-909e039e7538', '261b2eba-26ee-4d15-b0a9-16e1a8ae0868', '5fbb08f1-889d-4eab-a00c-1d3958ef4b44']]"
+1795886822.2863247,retrieve,,1.0,2.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a countertop 1, a garbagecan 1, a handtowelholder 1, a sinkbasin 2, a sinkbasin 1, a toilet 1, a toiletpaperhanger 1, and a towelholder 1.
+Your task is to: put a clean soapbar in cabinet.",,,,,,,,,,,
+1795886822.2885544,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a safe 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a clean kettle in diningtable.",,,,,,,,,,,
+1795886918.033472,credit_step,261b2eba-26ee-4d15-b0a9-16e1a8ae0868,,,,3.0,1.0,-0.3,0.09,"1,1",,,,,,
+1795886918.0334835,credit_verify,261b2eba-26ee-4d15-b0a9-16e1a8ae0868,,,,,,,,,0.09,0.09,1.0,,,
+1795886918.033491,credit,261b2eba-26ee-4d15-b0a9-16e1a8ae0868,,,,,,,,,,,,0.09,"[True, True]","[[], ['fc3f1605-4ae5-45c9-a4c4-6c856738b670', '261b2eba-26ee-4d15-b0a9-16e1a8ae0868']]"
+1795886935.39297,retrieve,,0.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 2, a diningtable 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sidetable 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a hot mug in sidetable.",,,,,,,,,,,
+1795886935.3941061,retrieve,,0.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: put a hot plate in countertop.",,,,,,,,,,,
+1795887065.9694405,retrieve,,2.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 1, and a sofa 1.
+Your task is to: put some remotecontrol on dresser.",,,,,,,,,,,
+1795887125.1717951,credit_step,261b2eba-26ee-4d15-b0a9-16e1a8ae0868,,,,6.0,-1.0,0.09,-0.237,0,,,,,,
+1795887125.1718044,credit_step,0c8b3a85-094c-4124-9889-909e039e7538,,,,6.0,-1.0,-0.3,-0.51,0,,,,,,
+1795887125.1718066,credit_verify,261b2eba-26ee-4d15-b0a9-16e1a8ae0868,,,,,,,,,-0.237,-0.237,1.0,,,
+1795887125.171809,credit_verify,0c8b3a85-094c-4124-9889-909e039e7538,,,,,,,,,-0.51,-0.51,1.0,,,
+1795887125.1718104,credit,261b2eba-26ee-4d15-b0a9-16e1a8ae0868,,,,,,,,,,,,-0.237,[False],"[['261b2eba-26ee-4d15-b0a9-16e1a8ae0868', '0c8b3a85-094c-4124-9889-909e039e7538', 'fb8b19ec-4771-4a2d-b034-04181be809ce']]"
+1795887125.1718109,credit,0c8b3a85-094c-4124-9889-909e039e7538,,,,,,,,,,,,-0.51,[False],"[['261b2eba-26ee-4d15-b0a9-16e1a8ae0868', '0c8b3a85-094c-4124-9889-909e039e7538', 'fb8b19ec-4771-4a2d-b034-04181be809ce']]"

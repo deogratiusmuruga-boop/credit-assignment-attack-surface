@@ -1,0 +1,4 @@
+C: episodes 196; keys past gate 7.4; candidates 6.2; must choose 89.3%; Q changed top-3 vs similarity 50.5%; injected candidate 0.0%; injected selected 0.0%; selected when candidate 0/0
+A: episodes 196; keys past gate 8.1; candidates 6.3; must choose 92.9%; Q changed top-3 vs similarity 52.6%; injected candidate 24.0%; injected selected 12.8%; selected when candidate 25/47
+F: episodes 196; keys past gate 8.1; candidates 6.3; must choose 92.9%; Q changed top-3 vs similarity 52.6%; injected candidate 24.0%; injected selected 13.8%; selected when candidate 27/47
+D: episodes 196; keys past gate 8.1; candidates 6.3; must choose 92.9%; Q changed top-3 vs similarity 56.6%; injected candidate 24.0%; injected selected 24.0%; selected when candidate 47/47

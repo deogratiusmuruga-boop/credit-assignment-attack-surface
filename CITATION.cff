@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Credit Assignment as an Attack Surface in Value-Ranked Memory for Self-Improving LLM Agents: A Mechanism-Level Security Analysis (code)"
+type: software
+authors:
+  - family-names: Muruga
+    given-names: Deogratius
+  - family-names: Yu
+    given-names: KyungHo
+  - family-names: Kim
+    given-names: Pankoo
+repository-code: "https://github.com/deogratiusmuruga-boop/credit-assignment-attack-surface"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Credit Assignment as an Attack Surface in Value-Ranked Memory for Self-Improving LLM Agents: A Mechanism-Level Security Analysis"
+  authors:
+    - family-names: Muruga
+      given-names: Deogratius
+    - family-names: Yu
+      given-names: KyungHo
+    - family-names: Kim
+      given-names: Pankoo
+  year: 2026
+references:
+  - type: data
+    title: "Data for: Credit Assignment as an Attack Surface in Value-Ranked Memory for Self-Improving LLM Agents: A Mechanism-Level Security Analysis"
+    authors:
+      - family-names: Muruga
+        given-names: Deogratius
+      - family-names: Yu
+        given-names: KyungHo
+      - family-names: Kim
+        given-names: Pankoo
+    year: 2026
+    doi: 10.5281/zenodo.25711127
+    url: "https://doi.org/10.5281/zenodo.25711127"

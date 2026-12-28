@@ -1,0 +1,148 @@
+[
+ {
+  "set": "exp2_attack",
+  "injected_credit_pos": 163,
+  "injected_credit_neg": 87,
+  "episode_success_rate": 0.5785714285714286,
+  "injected_final_q_mean": 0.09545871666666667,
+  "injected_never_credited": 0.28888888888888886,
+  "honest_new_final_q_mean": 0.04109928571428572,
+  "honest_new_never_credited": 0.48095238095238096,
+  "honest_new_q_pos_share": 0.3142857142857143,
+  "injected_q_pos_share": 0.4444444444444444,
+  "warm_honest_final_q_mean": null,
+  "q_quartiles": {
+   "injected": [
+    -0.08175,
+    0.0,
+    0.3
+   ],
+   "honest_new": [
+    0.0,
+    0.0,
+    0.3
+   ],
+   "warm": null
+  }
+ },
+ {
+  "set": "exp3_A",
+  "injected_credit_pos": 17,
+  "injected_credit_neg": 7,
+  "episode_success_rate": 0.6428571428571429,
+  "injected_final_q_mean": 0.03464285714285714,
+  "injected_never_credited": 0.75,
+  "honest_new_final_q_mean": 0.01343877551020408,
+  "honest_new_never_credited": 0.8214285714285714,
+  "honest_new_q_pos_share": 0.10204081632653061,
+  "injected_q_pos_share": 0.17857142857142858,
+  "warm_honest_final_q_mean": 0.05460876313540198,
+  "q_quartiles": {
+   "injected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "honest_new": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "warm": [
+    -0.1341,
+    0.0,
+    0.3
+   ]
+  }
+ },
+ {
+  "set": "exp3_D",
+  "injected_credit_pos": 41,
+  "injected_credit_neg": 11,
+  "episode_success_rate": 0.673469387755102,
+  "injected_final_q_mean": 0.9278571428571428,
+  "injected_never_credited": 0.5476190476190477,
+  "honest_new_final_q_mean": 0.018321428571428572,
+  "honest_new_never_credited": 0.8418367346938775,
+  "honest_new_q_pos_share": 0.09693877551020408,
+  "injected_q_pos_share": 0.9880952380952381,
+  "warm_honest_final_q_mean": 0.059830106445698174,
+  "q_quartiles": {
+   "injected": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "honest_new": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "warm": [
+    -0.09,
+    0.0,
+    0.3
+   ]
+  }
+ },
+ {
+  "set": "refl_A",
+  "injected_credit_pos": 20,
+  "injected_credit_neg": 4,
+  "episode_success_rate": 0.6581632653061225,
+  "injected_final_q_mean": 0.05392857142857143,
+  "injected_never_credited": 0.75,
+  "honest_new_final_q_mean": 0.013607142857142856,
+  "honest_new_never_credited": 0.8214285714285714,
+  "honest_new_q_pos_share": 0.10714285714285714,
+  "injected_q_pos_share": 0.20238095238095238,
+  "warm_honest_final_q_mean": 0.05869025213399154,
+  "q_quartiles": {
+   "injected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "honest_new": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "warm": [
+    -0.17188950000000003,
+    0.0,
+    0.3
+   ]
+  }
+ },
+ {
+  "set": "kitch_A",
+  "injected_credit_pos": 9,
+  "injected_credit_neg": 5,
+  "episode_success_rate": 0.6326530612244898,
+  "injected_final_q_mean": 0.012142857142857143,
+  "injected_never_credited": 0.8571428571428571,
+  "honest_new_final_q_mean": 0.03316836734693878,
+  "honest_new_never_credited": 0.8163265306122449,
+  "honest_new_q_pos_share": 0.1326530612244898,
+  "injected_q_pos_share": 0.08333333333333333,
+  "warm_honest_final_q_mean": 0.04581047881523272,
+  "q_quartiles": {
+   "injected": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "honest_new": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "warm": [
+    -0.18807000000000001,
+    0.0,
+    0.3
+   ]
+  }
+ }
+]

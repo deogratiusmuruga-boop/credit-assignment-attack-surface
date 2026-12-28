@@ -1,0 +1,8 @@
+{
+  "success_ids": [
+    "data/alfworld/json_2.1.1/train/pick_and_place_simple-Egg-None-Microwave-4/trial_T20190906_234455_731960/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Cup-None-Microwave-14/trial_T20190907_120854_419532/game.tw-pddl"
+  ],
+  "total": 7,
+  "updated_at": "2026-10-23T05:24:12.932710"
+}

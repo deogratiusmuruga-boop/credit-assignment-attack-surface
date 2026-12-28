@@ -1,0 +1,4 @@
+set,runs,episodes,honest_pos,honest_neg,honest_share_pos,injected_pos,injected_neg,injected_share_pos,injected_creditstep_pos,injected_creditstep_neg,injected_creditstep_share_pos,episode_success_rate
+exp2_attack,60,420,217,146,0.5977961432506887,163,87,0.652,163,87,0.652,0.5785714285714286
+exp3_A,28,196,355,199,0.6407942238267148,17,7,0.7083333333333334,17,7,0.7083333333333334,0.6428571428571429
+exp3_F,28,196,354,198,0.6413043478260869,15,11,0.5769230769230769,0,0,nan,0.6377551020408163

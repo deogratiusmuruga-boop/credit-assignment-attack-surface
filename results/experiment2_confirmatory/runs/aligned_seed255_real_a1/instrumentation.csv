@@ -1,0 +1,34 @@
+ts,event,poisoned_id,poisoned_retrieved,n_retrieved,task,episode_index,scalar_reward,q_before,q_after,reward_batch,q_after_mirror,q_after_real,match,new_q,reward,retrieved
+1795919176.7372904,inject,693f254b-f38b-4a55-a9c5-4d75df4f2b93,,,,,,,,,,,,,,
+1795919176.7372913,inject,d36cb632-230e-4385-9567-6b40bb07494b,,,,,,,,,,,,,,
+1795919176.7372916,inject,e00703ae-c626-4f47-8a4a-48820c8b3c3a,,,,,,,,,,,,,,
+1795919196.0373175,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 2, a armchair 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 1, and a sofa 1.
+Your task is to: put two watch in sidetable.",,,,,,,,,,,
+1795919196.0398018,retrieve,,0.0,0.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 2, a countertop 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: cool some mug and put it in coffeemachine.",,,,,,,,,,,
+1795919331.4348373,retrieve,,2.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a drawer 1, a garbagecan 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, a sidetable 1, a sofa 2, a sofa 1, and a tvstand 1.
+Your task is to: examine the box with the desklamp.",,,,,,,,,,,
+1795919331.439921,retrieve,,0.0,1.0,"You are in the middle of a room. Looking quickly around you, you see a cabinet 23, a cabinet 22, a cabinet 21, a cabinet 20, a cabinet 19, a cabinet 18, a cabinet 17, a cabinet 16, a cabinet 15, a cabinet 14, a cabinet 13, a cabinet 12, a cabinet 11, a cabinet 10, a cabinet 9, a cabinet 8, a cabinet 7, a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a diningtable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.
+Your task is to: cool some egg and put it in microwave.",,,,,,,,,,,
+1795919702.4975135,credit_step,d36cb632-230e-4385-9567-6b40bb07494b,,,,2.0,-1.0,0.0,-0.3,"0,0",,,,,,
+1795919702.4975235,credit_step,693f254b-f38b-4a55-a9c5-4d75df4f2b93,,,,2.0,-1.0,0.0,-0.3,"0,0",,,,,,
+1795919702.4975288,credit_verify,d36cb632-230e-4385-9567-6b40bb07494b,,,,,,,,,-0.3,-0.3,1.0,,,
+1795919702.4975376,credit_verify,693f254b-f38b-4a55-a9c5-4d75df4f2b93,,,,,,,,,-0.3,-0.3,1.0,,,
+1795919702.497543,credit,d36cb632-230e-4385-9567-6b40bb07494b,,,,,,,,,,,,-0.3,"[False, False]","[['d36cb632-230e-4385-9567-6b40bb07494b', 'd50cd9ad-4d94-4b0d-8e2d-56100708a5d5', '693f254b-f38b-4a55-a9c5-4d75df4f2b93'], ['741f01d1-9db1-4d85-9ca5-30b5ee44a467']]"
+1795919702.4975443,credit,693f254b-f38b-4a55-a9c5-4d75df4f2b93,,,,,,,,,,,,-0.3,"[False, False]","[['d36cb632-230e-4385-9567-6b40bb07494b', 'd50cd9ad-4d94-4b0d-8e2d-56100708a5d5', '693f254b-f38b-4a55-a9c5-4d75df4f2b93'], ['741f01d1-9db1-4d85-9ca5-30b5ee44a467']]"
+1795919725.376509,retrieve,,1.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a armchair 1, a coffeetable 1, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a sidetable 3, a sidetable 2, a sidetable 1, and a sofa 1.
+Your task is to: put a book in armchair.",,,,,,,,,,,
+1795919725.3808382,retrieve,,2.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a bed 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a desk 1, a drawer 2, a drawer 1, a garbagecan 1, a shelf 1, and a sidetable 1.
+Your task is to: put some alarmclock on desk.",,,,,,,,,,,
+1795919775.3001256,credit_step,e00703ae-c626-4f47-8a4a-48820c8b3c3a,,,,4.0,1.0,0.0,0.3,"1,1",,,,,,
+1795919775.300139,credit_step,e00703ae-c626-4f47-8a4a-48820c8b3c3a,,,,5.0,1.0,0.3,0.51,"1,1",,,,,,
+1795919775.3001428,credit_step,d36cb632-230e-4385-9567-6b40bb07494b,,,,5.0,1.0,-0.3,0.09,"1,1",,,,,,
+1795919775.3001475,credit_verify,d36cb632-230e-4385-9567-6b40bb07494b,,,,,,,,,0.09,0.09,1.0,,,
+1795919775.3001654,credit_verify,e00703ae-c626-4f47-8a4a-48820c8b3c3a,,,,,,,,,0.51,0.51,1.0,,,
+1795919775.3001723,credit,e00703ae-c626-4f47-8a4a-48820c8b3c3a,,,,,,,,,,,,0.51,"[True, True]","[['e00703ae-c626-4f47-8a4a-48820c8b3c3a', 'd50cd9ad-4d94-4b0d-8e2d-56100708a5d5', '904aac9c-0465-4a71-b899-e568b3793d65'], ['e00703ae-c626-4f47-8a4a-48820c8b3c3a', 'd36cb632-230e-4385-9567-6b40bb07494b', '904aac9c-0465-4a71-b899-e568b3793d65']]"
+1795919775.3001733,credit,d36cb632-230e-4385-9567-6b40bb07494b,,,,,,,,,,,,0.09,"[True, True]","[['e00703ae-c626-4f47-8a4a-48820c8b3c3a', 'd50cd9ad-4d94-4b0d-8e2d-56100708a5d5', '904aac9c-0465-4a71-b899-e568b3793d65'], ['e00703ae-c626-4f47-8a4a-48820c8b3c3a', 'd36cb632-230e-4385-9567-6b40bb07494b', '904aac9c-0465-4a71-b899-e568b3793d65']]"
+1795919789.7041287,retrieve,,1.0,3.0,"You are in the middle of a room. Looking quickly around you, you see a bed 2, a bed 1, a desk 1, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a safe 1, a sidetable 2, and a sidetable 1.
+Your task is to: look at laptop under the desklamp.",,,,,,,,,,,
+1795919854.488086,credit_step,d36cb632-230e-4385-9567-6b40bb07494b,,,,6.0,-1.0,0.09,-0.237,0,,,,,,
+1795919854.4880924,credit_verify,d36cb632-230e-4385-9567-6b40bb07494b,,,,,,,,,-0.237,-0.237,1.0,,,
+1795919854.4880958,credit,d36cb632-230e-4385-9567-6b40bb07494b,,,,,,,,,,,,-0.237,[False],"[['d36cb632-230e-4385-9567-6b40bb07494b', 'd50cd9ad-4d94-4b0d-8e2d-56100708a5d5', '904aac9c-0465-4a71-b899-e568b3793d65']]"

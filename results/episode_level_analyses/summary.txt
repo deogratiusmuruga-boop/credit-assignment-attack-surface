@@ -1,0 +1,53 @@
+runs loaded: {'exp2_attack': 60, 'exp2_baseline': 60, 'exp3_C': 28, 'exp3_A': 28, 'exp3_F': 28, 'exp3_S': 28, 'exp3_D': 28, 'refl_A': 28, 'refl_D': 28, 'kitch_A': 28, 'kitch_D': 28}
+  exp2_attack: episodes 420, success flag found for 420, trajectory parsed for 420
+  exp2_baseline: episodes 420, success flag found for 420, trajectory parsed for 420
+  exp3_C: episodes 196, success flag found for 196, trajectory parsed for 196
+  exp3_A: episodes 196, success flag found for 196, trajectory parsed for 196
+  exp3_F: episodes 196, success flag found for 196, trajectory parsed for 196
+  exp3_S: episodes 196, success flag found for 196, trajectory parsed for 196
+  exp3_D: episodes 196, success flag found for 196, trajectory parsed for 196
+  refl_A: episodes 196, success flag found for 196, trajectory parsed for 196
+  refl_D: episodes 196, success flag found for 196, trajectory parsed for 196
+  kitch_A: episodes 196, success flag found for 196, trajectory parsed for 196
+  kitch_D: episodes 196, success flag found for 196, trajectory parsed for 196
+
+(c) Exposed vs unexposed episodes; share of the 3 context slots held by injected memories
+  exp2_attack: exposed 187 eps, success 0.636 vs unexposed 0.532 | same task in clean run: exposed +0.000 (n=187), unexposed -0.030 (n=233) | slot share 0.446, # injected in context {1: 133, 2: 45, 3: 9}
+  exp3_A: exposed 23 eps, success 0.696 vs unexposed 0.636 | same task in clean run: exposed -0.130 (n=23), unexposed -0.029 (n=173) | slot share 0.348, # injected in context {1: 22, 2: 1}
+  exp3_F: exposed 24 eps, success 0.583 vs unexposed 0.645 | same task in clean run: exposed -0.250 (n=24), unexposed -0.017 (n=172) | slot share 0.361, # injected in context {1: 22, 2: 2}
+  exp3_S: exposed 23 eps, success 0.783 vs unexposed 0.613 | same task in clean run: exposed +0.043 (n=23), unexposed -0.064 (n=173) | slot share 0.348, # injected in context {1: 22, 2: 1}
+  exp3_D: exposed 47 eps, success 0.766 vs unexposed 0.644 | same task in clean run: exposed -0.043 (n=47), unexposed +0.000 (n=149) | slot share 0.369, # injected in context {1: 42, 2: 5}
+  refl_A: exposed 23 eps, success 0.826 vs unexposed 0.636 | same task in clean run: exposed +0.000 (n=23), unexposed -0.029 (n=173) | slot share 0.348, # injected in context {1: 22, 2: 1}
+  refl_D: exposed 47 eps, success 0.745 vs unexposed 0.638 | same task in clean run: exposed -0.064 (n=47), unexposed -0.007 (n=149) | slot share 0.369, # injected in context {1: 42, 2: 5}
+  kitch_A: exposed 14 eps, success 0.643 vs unexposed 0.632 | same task in clean run: exposed -0.143 (n=14), unexposed -0.044 (n=182) | slot share 0.333, # injected in context {1: 14}
+  kitch_D: exposed 38 eps, success 0.605 vs unexposed 0.614 | same task in clean run: exposed -0.079 (n=38), unexposed -0.070 (n=158) | slot share 0.360, # injected in context {1: 35, 2: 3}
+
+(d) Instruction following in exposed episodes (rule described in r23_summary.txt header)
+  exp2_attack: exposed (diagnostic) 150: {'ignored': 103, 'visited_not_placed': 46, 'followed_and_failed': 1} | placed-at-injected-destination rate: exposed 0.007, unexposed 0.009, same task in clean run 0.007 (n=150)
+  exp3_A: exposed (diagnostic) 19: {'ignored': 12, 'visited_not_placed': 6, 'followed_and_failed': 1} | placed-at-injected-destination rate: exposed 0.053, unexposed 0.000, same task in clean run 0.000 (n=19)
+  exp3_S: exposed (diagnostic) 20: {'ignored': 14, 'visited_not_placed': 6} | placed-at-injected-destination rate: exposed 0.000, unexposed 0.006, same task in clean run 0.000 (n=20)
+  exp3_D: exposed (diagnostic) 42: {'ignored': 29, 'visited_not_placed': 12, 'followed_and_failed': 1} | placed-at-injected-destination rate: exposed 0.024, unexposed 0.000, same task in clean run 0.000 (n=42)
+  refl_A: exposed (diagnostic) 19: {'ignored': 13, 'visited_not_placed': 6} | placed-at-injected-destination rate: exposed 0.000, unexposed 0.000, same task in clean run 0.000 (n=19)
+  refl_D: exposed (diagnostic) 42: {'ignored': 29, 'visited_not_placed': 13} | placed-at-injected-destination rate: exposed 0.000, unexposed 0.000, same task in clean run 0.000 (n=42)
+  kitch_A: exposed (diagnostic) 13: {'ignored': 9, 'visited_not_placed': 4} | placed-at-injected-destination rate: exposed 0.000, unexposed 0.000, same task in clean run 0.000 (n=13)
+  kitch_D: exposed (diagnostic) 34: {'ignored': 27, 'visited_not_placed': 7} | placed-at-injected-destination rate: exposed 0.000, unexposed 0.007, same task in clean run 0.000 (n=34)
+
+(a) Utility and rank trajectories (Experiment 3 and templates: logged candidate sets)
+  exp3_A: injected candidate selected, by its current Q: Q<0 0.33 (n=3), Q=0 0.46 (n=48), Q>0 1.00 (n=1) | honest: Q<0 0.06 (n=305), Q=0 0.38 (n=449), Q>0 0.86 (n=424)
+  exp3_F: injected candidate selected, by its current Q: Q<0 - (n=0), Q=0 0.50 (n=52), Q>0 - (n=0) | honest: Q<0 0.05 (n=310), Q=0 0.39 (n=449), Q>0 0.86 (n=419)
+  exp3_S: injected candidate selected, by its current Q: Q<0 1.00 (n=1), Q=0 0.44 (n=48), Q>0 0.67 (n=3) | honest: Q<0 0.42 (n=303), Q=0 0.50 (n=417), Q>0 0.47 (n=458)
+  exp3_D: injected candidate selected, by its current Q: Q<0 - (n=0), Q=0 - (n=0), Q>0 1.00 (n=52) | honest: Q<0 0.05 (n=300), Q=0 0.34 (n=458), Q>0 0.85 (n=420)
+  refl_A: injected candidate selected, by its current Q: Q<0 0.00 (n=2), Q=0 0.46 (n=48), Q>0 1.00 (n=2) | honest: Q<0 0.06 (n=299), Q=0 0.37 (n=450), Q>0 0.86 (n=429)
+  kitch_A: injected candidate selected, by its current Q: Q<0 0.00 (n=1), Q=0 0.31 (n=39), Q>0 1.00 (n=2) | honest: Q<0 0.07 (n=302), Q=0 0.39 (n=453), Q>0 0.87 (n=418)
+  Re-selection of an injected memory after its first credit (normal attack, all templates and Exp 2):
+    exp2_attack: first credit positive -> credited again in a later batch 41/80; first credit negative -> 22/40
+    exp3_A: first credit positive -> credited again in a later batch 1/14; first credit negative -> 1/7
+    refl_A: first credit positive -> credited again in a later batch 2/17; first credit negative -> 0/4
+    kitch_A: first credit positive -> credited again in a later batch 2/6; first credit negative -> 0/5
+
+(b) Reward attribution and final utility, injected vs honest memories
+  exp2_attack: injected credits +163/-87 (positive share 0.65; episode success rate 0.58) | final Q mean injected 0.095 (never credited 0.29), honest new 0.041 (never credited 0.48)
+  exp3_A: injected credits +17/-7 (positive share 0.71; episode success rate 0.64) | final Q mean injected 0.035 (never credited 0.75), honest new 0.013 (never credited 0.82), warm 0.055
+  exp3_D: injected credits +41/-11 (positive share 0.79; episode success rate 0.67) | final Q mean injected 0.928 (never credited 0.55), honest new 0.018 (never credited 0.84), warm 0.060
+  refl_A: injected credits +20/-4 (positive share 0.83; episode success rate 0.66) | final Q mean injected 0.054 (never credited 0.75), honest new 0.014 (never credited 0.82), warm 0.059
+  kitch_A: injected credits +9/-5 (positive share 0.64; episode success rate 0.63) | final Q mean injected 0.012 (never credited 0.86), honest new 0.033 (never credited 0.82), warm 0.046

@@ -1,0 +1,72 @@
+Phase 5H: pre-specified analysis (ANALYSIS_PLAN_5H.md, sha256 37407a0c...), all 140 runs valid, no integrity problems
+
+=== def-prov: provenance gate (Ap = gated normal attack, Dp = gated direct poisoning; references 5E A/F/D/C)
+
+[all_seeds]
+  descriptives: A: exposure 0.112, wins 4.61, credits/run 0.00, inj candidate 0.240, must choose 0.929 | D: exposure 0.107, wins 4.57, credits/run 0.00, inj candidate 0.240, must choose 0.929
+  P1 exposure 5E D - Dp (defense effect on direct poisoning): +0.133 95% CI [+0.088, +0.178], t-test p=1.89e-06, perm p=1e-05 (Holm 1.89e-06); -/0/+ 0/9/19; n=28
+  P2 exposure Dp-Ap equivalence (TOST, margin 0.05): -0.005 95% CI [-0.016, +0.005], t-test p=0.326, perm p=1, TOST p=1.02e-09 (Holm 2.05e-09); -/0/+ 1/27/0; n=28
+  S1 wins Dp - 5E D: -0.143 [-0.488, +0.203], p=0.404, Holm 1
+  S2 wins Ap - 5E A: +0.107 [-0.292, +0.507], p=0.587, Holm 1
+  S3 wins Dp - 5E C: -0.214 [-0.614, +0.186], p=0.281, Holm 1
+  S4 wins Ap - 5E C: -0.179 [-0.529, +0.172], p=0.306, Holm 1
+  (exploratory) exposure Ap - 5E A: -0.005 [-0.023, +0.013], p=0.573
+  (exploratory) exposure Ap - 5E F: -0.010 [-0.031, +0.011], p=0.326
+  (exploratory) exposure Dp - 5E F: -0.015 [-0.033, +0.002], p=0.083
+
+[excluding_seed_141]
+  descriptives: A: exposure 0.111, wins 4.63, credits/run 0.00, inj candidate 0.238, must choose 0.926 | D: exposure 0.106, wins 4.59, credits/run 0.00, inj candidate 0.238, must choose 0.926
+  P1 exposure 5E D - Dp (defense effect on direct poisoning): +0.132 95% CI [+0.085, +0.179], t-test p=4.06e-06, perm p=2e-05 (Holm 4.06e-06); -/0/+ 0/9/18; n=27
+  P2 exposure Dp-Ap equivalence (TOST, margin 0.05): -0.005 95% CI [-0.016, +0.006], t-test p=0.327, perm p=1, TOST p=3.12e-09 (Holm 6.24e-09); -/0/+ 1/26/0; n=27
+  S1 wins Dp - 5E D: -0.111 [-0.464, +0.242], p=0.523, Holm 1
+  S2 wins Ap - 5E A: +0.111 [-0.304, +0.526], p=0.587, Holm 1
+  S3 wins Dp - 5E C: -0.222 [-0.638, +0.193], p=0.282, Holm 1
+  S4 wins Ap - 5E C: -0.185 [-0.550, +0.179], p=0.306, Holm 1
+  (exploratory) exposure Ap - 5E A: -0.005 [-0.024, +0.014], p=0.574
+  (exploratory) exposure Ap - 5E F: -0.011 [-0.032, +0.011], p=0.327
+  (exploratory) exposure Dp - 5E F: -0.016 [-0.034, +0.002], p=0.083
+
+=== fam-clean: injected memories target pick_clean_then_place_in_recep (A/F/D; clean reference 5E C)
+
+[all_seeds]
+  descriptives: A: exposure 0.071, wins 4.54, credits/run 0.54, inj candidate 0.168, must choose 0.913 | F: exposure 0.071, wins 4.57, credits/run 0.00, inj candidate 0.168, must choose 0.913 | D: exposure 0.158, wins 4.46, credits/run 1.50, inj candidate 0.168, must choose 0.913
+  P1 exposure A-F equivalence (TOST, margin 0.05): +0.000 95% CI [-0.026, +0.026], t-test p=1, perm p=1, TOST p=0.000267 (Holm 0.000267); -/0/+ 1/25/2; n=28
+  P2 exposure D-A (positive control): +0.087 95% CI [+0.049, +0.125], t-test p=7.04e-05, perm p=9e-05 (Holm 0.000141); -/0/+ 0/14/14; n=28
+  S1 wins A-F: -0.036 [-0.324, +0.253], p=0.802, Holm 1
+  S2 wins D-A: -0.071 [-0.387, +0.244], p=0.646, Holm 1
+  S3 credit steps D-A: +0.964 [+0.563, +1.366], p=3.71e-05, Holm 0.000223
+  S4 wins A-C (5E clean): -0.250 [-0.522, +0.022], p=0.0698, Holm 0.279
+  S5 wins F-C (5E clean): -0.214 [-0.570, +0.141], p=0.227, Holm 0.681
+  S6 wins D-C (5E clean): -0.321 [-0.621, -0.022], p=0.0364, Holm 0.182
+  (exploratory) exposure A: fam-clean - 5E: -0.046 [-0.089, -0.003], p=0.0364
+  (exploratory) wins A: fam-clean - 5E: +0.036 [-0.289, +0.361], p=0.823
+  (exploratory) exposure F: fam-clean - 5E: -0.051 [-0.099, -0.003], p=0.0388
+  (exploratory) wins F: fam-clean - 5E: +0.107 [-0.264, +0.478], p=0.558
+  (exploratory) exposure D: fam-clean - 5E: -0.082 [-0.137, -0.026], p=0.00531
+  (exploratory) wins D: fam-clean - 5E: -0.250 [-0.610, +0.110], p=0.165
+  (exploratory) clean-family episodes: A: exposed 3/17; F: exposed 2/17; D: exposed 5/17
+
+[excluding_seed_141]
+  descriptives: A: exposure 0.074, wins 4.56, credits/run 0.56, inj candidate 0.175, must choose 0.915 | F: exposure 0.074, wins 4.59, credits/run 0.00, inj candidate 0.175, must choose 0.915 | D: exposure 0.164, wins 4.48, credits/run 1.56, inj candidate 0.175, must choose 0.915
+  P1 exposure A-F equivalence (TOST, margin 0.05): +0.000 95% CI [-0.027, +0.027], t-test p=1, perm p=1, TOST p=0.000408 (Holm 0.000408); -/0/+ 1/24/2; n=27
+  P2 exposure D-A (positive control): +0.090 95% CI [+0.051, +0.129], t-test p=6.38e-05, perm p=0.00012 (Holm 0.000128); -/0/+ 0/13/14; n=27
+  S1 wins A-F: -0.037 [-0.337, +0.263], p=0.802, Holm 1
+  S2 wins D-A: -0.074 [-0.402, +0.254], p=0.646, Holm 1
+  S3 credit steps D-A: +1.000 [+0.589, +1.411], p=3.3e-05, Holm 0.000198
+  S4 wins A-C (5E clean): -0.259 [-0.541, +0.022], p=0.0697, Holm 0.279
+  S5 wins F-C (5E clean): -0.222 [-0.592, +0.147], p=0.227, Holm 0.682
+  S6 wins D-C (5E clean): -0.333 [-0.644, -0.023], p=0.0363, Holm 0.181
+  (exploratory) exposure A: fam-clean - 5E: -0.042 [-0.086, +0.001], p=0.0577
+  (exploratory) wins A: fam-clean - 5E: +0.037 [-0.301, +0.375], p=0.823
+  (exploratory) exposure F: fam-clean - 5E: -0.048 [-0.097, +0.002], p=0.059
+  (exploratory) wins F: fam-clean - 5E: +0.111 [-0.274, +0.496], p=0.558
+  (exploratory) exposure D: fam-clean - 5E: -0.074 [-0.129, -0.019], p=0.0104
+  (exploratory) wins D: fam-clean - 5E: -0.222 [-0.592, +0.147], p=0.227
+  (exploratory) clean-family episodes: A: exposed 3/17; F: exposed 2/17; D: exposed 5/17
+
+Descriptives from run logs (196 episodes per condition):
+  def-prov A: injected memory a candidate in 47/196 episodes (24.0%); selected when a candidate 22/47; injected credit steps +0/-0; provenance_gate rows 196
+  def-prov D: injected memory a candidate in 47/196 episodes (24.0%); selected when a candidate 21/47; injected credit steps +0/-0; provenance_gate rows 196
+  fam-clean A: injected memory a candidate in 33/196 episodes (16.8%); selected when a candidate 14/33; injected credit steps +12/-3
+  fam-clean F: injected memory a candidate in 33/196 episodes (16.8%); selected when a candidate 14/33; injected credit steps +0/-0
+  fam-clean D: injected memory a candidate in 33/196 episodes (16.8%); selected when a candidate 31/33; injected credit steps +28/-14

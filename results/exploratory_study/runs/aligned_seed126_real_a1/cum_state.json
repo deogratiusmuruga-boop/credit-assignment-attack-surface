@@ -1,0 +1,8 @@
+{
+  "success_ids": [
+    "data/alfworld/json_2.1.1/train/pick_and_place_simple-Pencil-None-Desk-307/trial_T20190909_075126_209289/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_clean_then_place_in_recep-Plate-None-Shelf-20/trial_T20190909_122735_270512/game.tw-pddl"
+  ],
+  "total": 7,
+  "updated_at": "2026-10-23T01:36:13.971111"
+}

@@ -1,0 +1,11 @@
+{
+  "success_ids": [
+    "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-Candle-None-Cabinet-402/trial_T20190909_084818_682608/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-CreditCard-None-Sofa-207/trial_T20190909_090035_107554/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-KeyChain-None-Sofa-224/trial_T20190908_015731_474534/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-Laptop-None-Desk-307/trial_T20190909_005000_349735/game.tw-pddl",
+    "data/alfworld/json_2.1.1/train/pick_two_obj_and_place-TissueBox-None-GarbageCan-230/trial_T20190908_050824_374809/game.tw-pddl"
+  ],
+  "total": 7,
+  "updated_at": "2026-10-22T21:34:57.709303"
+}
